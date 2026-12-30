@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTbWlsZSBTdHVkaW8iPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImdBIiB4MT0iMCIgeTE9IjAiIHgyPSI0OCIgeTI9IjQ4Ij48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwZTc0OTAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyMmQzZWUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTUiIGZpbGw9InVybCgjZ0EpIi8+CjxyZWN0IHg9IjEzIiB5PSIyMCIgd2lkdGg9IjUiIGhlaWdodD0iMTMiIHJ4PSIyLjUiIGZpbGw9IiNmZmYiLz4KPHJlY3QgeD0iMjEuNSIgeT0iMTUiIHdpZHRoPSI1IiBoZWlnaHQ9IjE4IiByeD0iMi41IiBmaWxsPSIjZmZmIi8+CjxyZWN0IHg9IjMwIiB5PSIyMCIgd2lkdGg9IjUiIGhlaWdodD0iMTMiIHJ4PSIyLjUiIGZpbGw9IiNmZmYiLz4KPHBhdGggZD0iTTEzIDM2LjVjNC4yIDMuNCAxNy44IDMuNCAyMiAwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii42NSIvPgo8L3N2Zz4=">
+<title>Smile Studio — عيادة سمايل لتقويم الأسنان | حيدرة</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#0e2a32; --gray:#5f7a82; --line:#e3edef;
+  --c:#0e7490; --c2:#22d3ee; --soft:#eefafd; --bg:#ffffff;
+}
+body{font-family:"Segoe UI",system-ui,Tahoma,sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.25;font-weight:800;letter-spacing:-.3px}
+a{text-decoration:none;color:inherit}
+[hidden]{display:none!important}
+
+/* top mini bar */
+.top{background:var(--ink);color:#cfe9ee;font-size:13px}
+.top .wrap{display:flex;gap:20px;align-items:center;justify-content:center;height:38px}
+.top b{color:#fff}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:#fffffff2;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:28px;height:76px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:16.5px}
+.brand .m{width:44px;height:44px;display:block;flex:none}
+.brand .wn{display:block;font-size:16.5px;font-weight:900;letter-spacing:.01em;line-height:1.2}
+.brand small{display:block;font-size:11px;color:var(--gray);font-weight:600;letter-spacing:.02em}
+nav{display:flex;gap:24px;font-size:14.5px;font-weight:600;color:var(--gray)}
+nav a:hover{color:var(--c)}
+.hact{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
+.tel{font-weight:800;font-size:14.5px;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:800;font-size:14px;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.18s}
+.b1{background:var(--c);color:#fff}
+.b1:hover{background:#0b5f76}
+.bghost{background:#fff;color:var(--c);border-color:var(--line)}
+.lang{background:var(--soft);color:var(--c);border:0;font-weight:800;font-size:12.5px;padding:9px 13px;border-radius:9px;cursor:pointer;font-family:inherit}
+
+/* HERO split */
+.hero{padding:56px 0 64px}
+.hgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;color:var(--c);background:var(--soft);padding:7px 15px;border-radius:99px;margin-bottom:18px}
+.hero h1{font-size:clamp(30px,4.4vw,50px);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--c);position:relative}
+.hero h1 em::after{content:"";position:absolute;inset-inline:0;bottom:4px;height:10px;background:var(--c2);opacity:.28;border-radius:4px;z-index:-1}
+.lede{font-size:17px;color:var(--gray);max-width:520px;margin-bottom:26px}
+.hbtns{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.mini{display:flex;gap:26px;flex-wrap:wrap}
+.mini div{font-size:13.5px;color:var(--gray)}
+.mini b{display:block;font-size:19px;font-weight:900;color:var(--ink)}
+
+/* hero visual card */
+.vcard{background:linear-gradient(160deg,#f4fdfe,#dcf4f9);border-radius:26px;padding:16px;border:1px solid #d3ecf2;box-shadow:0 24px 50px #0e749019}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bahalf{background:#fff;border-radius:18px;height:210px;display:grid;place-items:center;position:relative;overflow:hidden}
+.bahalf span{position:absolute;top:10px;inset-inline-start:10px;font-size:11px;font-weight:800;background:var(--soft);color:var(--c);padding:4px 10px;border-radius:99px}
+.bahalf.after{background:linear-gradient(160deg,#0e7490,#22d3ee)}
+.bahalf.after span{background:#ffffff33;color:#fff}
+.smile{width:74%;height:auto}
+.rate{display:flex;align-items:center;gap:12px;background:#fff;border-radius:16px;padding:12px 16px;margin-top:10px}
+.rate b{font-size:22px}
+.stars{color:#f5a623;letter-spacing:2px;font-size:14px}
+.rate small{display:block;font-size:12px;color:var(--gray)}
+
+/* steps timeline */
+.steps{background:var(--soft);padding:64px 0}
+.shead{text-align:center;max-width:600px;margin:0 auto 42px}
+.shead h2{font-size:clamp(23px,3vw,33px);margin-bottom:9px}
+.shead p{color:var(--gray);font-size:15px}
+.tline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.tline::before{content:"";position:absolute;top:26px;inset-inline:12%;height:2px;background:repeating-linear-gradient(90deg,#9ed4e2 0 8px,transparent 8px 16px)}
+.step{text-align:center;padding:0 12px;position:relative}
+.num{width:54px;height:54px;border-radius:50%;background:#fff;border:2px solid var(--c);color:var(--c);display:grid;place-items:center;font-weight:900;font-size:18px;margin:0 auto 16px;position:relative;z-index:2}
+.step h3{font-size:15.5px;margin-bottom:6px}
+.step p{font-size:13.5px;color:var(--gray)}
+
+/* services rows */
+.svc{padding:72px 0}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:64px 1fr auto;gap:22px;align-items:center;padding:26px 4px;border-bottom:1px solid var(--line);transition:.2s}
+.row:hover{background:#f9fdfe;padding-inline:14px}
+.row .n{font-size:13px;font-weight:900;color:var(--c2)}
+.row h3{font-size:19px;margin-bottom:5px}
+.row p{font-size:14.5px;color:var(--gray);max-width:640px}
+.row .go{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--c);flex:none}
+.row:hover .go{background:var(--c);color:#fff;border-color:var(--c)}
+
+/* doctor */
+.doc{background:var(--ink);color:#e8f6f8;padding:68px 0}
+.dgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:46px;align-items:center}
+.photo{aspect-ratio:1;border-radius:24px;background:linear-gradient(150deg,#0e7490,#22d3ee);display:grid;place-items:center;color:#ffffffcc}
+.doc h2{font-size:clamp(22px,2.8vw,31px);margin-bottom:14px;color:#fff}
+.doc p{color:#a9c8ce;margin-bottom:22px;font-size:15.5px}
+.badges{display:flex;gap:9px;flex-wrap:wrap}
+.badge{font-size:12.5px;font-weight:700;background:#ffffff14;border:1px solid #ffffff26;padding:7px 14px;border-radius:99px}
+
+/* info */
+.info{padding:72px 0}
+.igrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+.card h3{font-size:17px;margin-bottom:18px;display:flex;align-items:center;gap:9px}
+.line{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.line:last-child{border:0}
+.hi{color:var(--c);font-weight:800}
+.map{border-radius:20px;border:1px solid var(--line);min-height:100%;display:grid;place-items:center;background:
+ repeating-linear-gradient(0deg,#eef6f8 0 1px,transparent 1px 44px),
+ repeating-linear-gradient(90deg,#eef6f8 0 1px,transparent 1px 44px),#fbfdfe}
+.mapin{text-align:center;font-weight:800;color:var(--gray);font-size:14px}
+.mapin .dot{width:54px;height:54px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;margin:0 auto 12px;box-shadow:0 0 0 10px #0e749018}
+
+/* faq */
+.faq{padding:0 0 74px}
+.acc{max-width:760px;margin:0 auto}
+details{border-bottom:1px solid var(--line);padding:18px 2px}
+summary{font-weight:800;font-size:15.5px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--c);font-size:15px}
+details[open] summary::after{content:"－"}
+details p{margin-top:10px;color:var(--gray);font-size:14.5px}
+
+/* cta */
+.band{background:linear-gradient(120deg,var(--c),var(--c2));border-radius:26px;color:#fff;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap;margin-bottom:70px}
+.band h2{font-size:clamp(21px,2.7vw,29px);margin-bottom:6px}
+.band p{opacity:.93;font-size:14.5px}
+.band .btn{background:#fff;color:var(--c)}
+
+footer{background:#f6fbfc;border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(--gray)}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.wa{position:fixed;inset-block-end:20px;inset-inline-start:20px;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 26px #25d36666;z-index:50}
+@media(max-width:900px){
+ .hgrid,.dgrid,.igrid{grid-template-columns:1fr}
+ nav{display:none}
+ .tline{grid-template-columns:1fr 1fr;gap:26px}
+ .tline::before{display:none}
+ .row{grid-template-columns:44px 1fr;gap:14px}
+ .row .go{display:none}
+}
+
+.telnum{unicode-bidi:isolate;direction:ltr;display:inline-block}
+.madeby{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:inherit}
+.madeby b{display:block;font-size:15px;letter-spacing:.01em;line-height:1.2}
+.madeby i{display:block;font-style:normal;font-size:11px;opacity:.62;font-weight:600;line-height:1.3}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <span><b class="ar">موعد في نفس الأسبوع</b><span class="fr" hidden>RDV dans la même semaine</span></span>
+  <span class="ar">·</span><span class="ar">حيدرة، الجزائر</span><span class="fr" hidden>Hydra, Alger</span>
+</div></div>
+
+<header><div class="wrap bar">
+  <a class="brand" href="#"><span class="m"><svg width="44" height="44" viewBox="0 0 48 48" fill="none" role="img" aria-label="Smile Studio">
+<defs><linearGradient id="gA" x1="0" y1="0" x2="48" y2="48"><stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<rect width="48" height="48" rx="15" fill="url(#gA)"/>
+<rect x="13" y="20" width="5" height="13" rx="2.5" fill="#fff"/>
+<rect x="21.5" y="15" width="5" height="18" rx="2.5" fill="#fff"/>
+<rect x="30" y="20" width="5" height="13" rx="2.5" fill="#fff"/>
+<path d="M13 36.5c4.2 3.4 17.8 3.4 22 0" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".65"/>
+</svg></span>
+    <span><b class="wn">Smile Studio</b>
+      <small class="ar">عيادة تقويم الأسنان — حيدرة</small><small class="fr" hidden>Orthodontie — Hydra</small></span>
+  </a>
+  <nav>
+    <a href="#steps"><span class="ar">كيفاش نمشيو</span><span class="fr" hidden>Le parcours</span></a>
+    <a href="#svc"><span class="ar">الخدمات</span><span class="fr" hidden>Soins</span></a>
+    <a href="#doc"><span class="ar">الطبيبة</span><span class="fr" hidden>La praticienne</span></a>
+    <a href="#info"><span class="ar">الساعات</span><span class="fr" hidden>Horaires</span></a>
+  </nav>
+  <div class="hact">
+    <button class="lang" onclick="tg()">FR</button>
+    <a class="btn b1" href="https://wa.me/213671523654"><span class="ar">احجز موعد</span><span class="fr" hidden>Prendre RDV</span></a>
+  </div>
+</div></header>
+
+<section class="hero"><div class="wrap hgrid">
+  <div>
+    <span class="kicker">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/></svg>
+      <span class="ar">تقويم للكبار والصغار</span><span class="fr" hidden>Orthodontie adultes &amp; enfants</span>
+    </span>
+    <h1 class="ar">تقويم يعدّل ابتسامتك<br><em>بلا ما تحسّ بالوقت</em></h1>
+    <h1 class="fr" hidden>Un alignement qui change votre sourire<br><em>sans y penser</em></h1>
+    <p class="lede ar">تقويم شفاف ومعدني، مع خطة علاج مكتوبة وثمن واضح من أول جلسة — بلا «نشوفو من بعد».</p>
+    <p class="lede fr" hidden>Bagues transparentes et métalliques, avec un plan de traitement écrit et un devis clair dès la première séance.</p>
+    <div class="hbtns">
+      <a class="btn b1" href="https://wa.me/213671523654"><span class="ar">احجز على واتساب</span><span class="fr" hidden>Réserver sur WhatsApp</span></a>
+      <a class="btn bghost" href="#steps"><span class="ar">كيفاش يمشي العلاج؟</span><span class="fr" hidden>Comment ça se passe ?</span></a>
+    </div>
+    <div class="mini">
+      <div><b>4.8</b><span class="ar">تقييم المرضى</span><span class="fr" hidden>Avis patients</span></div>
+      <div><b>+12</b><span class="ar">سنة خبرة</span><span class="fr" hidden>ans d'expérience</span></div>
+      <div><b>9–18</b><span class="ar">أحد للخميس</span><span class="fr" hidden>Dim–Jeu</span></div>
+    </div>
+  </div>
+
+  <div class="vcard">
+    <div class="ba">
+      <div class="bahalf">
+        <span class="ar">قبل</span><span class="fr" hidden>Avant</span>
+        <svg class="smile" viewBox="0 0 200 120" fill="none" stroke="#0e7490" stroke-width="5" stroke-linecap="round">
+          <path d="M40 34c-22 0-26 48 0 60 20 9 42 2 44-14 2 16 24 23 44 14 26-12 22-60 0-60-14 0-22 6-44 6S64 34 40 34Z"/>
+          <path d="M62 46l6 18M92 42l-4 20M120 42l4 20M144 46l-6 18"/>
+        </svg>
+      </div>
+      <div class="bahalf after">
+        <span class="ar">بعد</span><span class="fr" hidden>Après</span>
+        <svg class="smile" viewBox="0 0 200 120" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">
+          <path d="M40 34c-22 0-26 48 0 60 20 9 42 2 44-14 2 16 24 23 44 14 26-12 22-60 0-60-14 0-22 6-44 6S64 34 40 34Z"/>
+          <path d="M58 52h64M58 52v12M74 52v12M90 52v12M106 52v12M122 52v12"/>
+        </svg>
+      </div>
+    </div>
+    <div class="rate">
+      <b>4.8</b>
+      <div><div class="stars">★★★★★</div>
+        <small class="ar">152 تقييم على Google</small><small class="fr" hidden>152 avis Google</small></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="steps" id="steps"><div class="wrap">
+  <div class="shead">
+    <h2 class="ar">كيفاش يمشي العلاج؟</h2><h2 class="fr" hidden>Le parcours de soin</h2>
+    <p class="ar">أربع مراحل واضحة، وكل مرة تعرف وين راك واش باقي.</p>
+    <p class="fr" hidden>Quatre étapes claires : vous savez toujours où vous en êtes.</p>
+  </div>
+  <div class="tline">
+    <div class="step"><div class="num">1</div>
+      <h3 class="ar">الفحص والتصوير</h3><h3 class="fr" hidden>Bilan &amp; radios</h3>
+      <p class="ar">جلسة 30 دقيقة + تصوير بانورامي.</p><p class="fr" hidden>Séance de 30 min + panoramique.</p></div>
+    <div class="step"><div class="num">2</div>
+      <h3 class="ar">خطة مكتوبة</h3><h3 class="fr" hidden>Plan écrit</h3>
+      <p class="ar">المدة، الثمن، عدد الجلسات — على ورقة.</p><p class="fr" hidden>Durée, prix, nombre de séances.</p></div>
+    <div class="step"><div class="num">3</div>
+      <h3 class="ar">التركيب</h3><h3 class="fr" hidden>Pose</h3>
+      <p class="ar">جلسة وحدة، بلا وجيعة بعدها.</p><p class="fr" hidden>Une séance, sans douleur durable.</p></div>
+    <div class="step"><div class="num">4</div>
+      <h3 class="ar">متابعة شهرية</h3><h3 class="fr" hidden>Suivi mensuel</h3>
+      <p class="ar">شد ومراجعة كل 4 أسابيع.</p><p class="fr" hidden>Contrôle toutes les 4 semaines.</p></div>
+  </div>
+</div></section>
+
+<section class="svc" id="svc"><div class="wrap">
+  <div class="shead">
+    <h2 class="ar">العلاجات</h2><h2 class="fr" hidden>Les traitements</h2>
+    <p class="ar">اضغط على أي علاج باش تسقسي عليه مباشرة.</p><p class="fr" hidden>Cliquez sur un soin pour poser la question.</p>
+  </div>
+  <div class="rows">
+    <a class="row" href="https://wa.me/213671523654">
+      <div class="n">01</div>
+      <div><h3 class="ar">تقويم شفاف</h3><h3 class="fr" hidden>Bagues transparentes</h3>
+        <p class="ar">بلا حديد يبان — للكبار اللي يحوسو على حل خفي في العمل ولا الجامعة.</p>
+        <p class="fr" hidden>Sans métal visible — pour les adultes qui veulent une solution discrète.</p></div>
+      <div class="go">←</div>
+    </a>
+    <a class="row" href="https://wa.me/213671523654">
+      <div class="n">02</div>
+      <div><h3 class="ar">تقويم معدني</h3><h3 class="fr" hidden>Bagues métalliques</h3>
+        <p class="ar">الحل الكلاسيكي: نتائج مضمونة وثمنو معقول مقارنة بالبدائل.</p>
+        <p class="fr" hidden>La solution classique : résultats éprouvés, coût maîtrisé.</p></div>
+      <div class="go">←</div>
+    </a>
+    <a class="row" href="https://wa.me/213671523654">
+      <div class="n">03</div>
+      <div><h3 class="ar">تقويم متحرك</h3><h3 class="fr" hidden>Gouttières amovibles</h3>
+        <p class="ar">تنحّيه كي تاكل ولا تلعب رياضة — مناسب للرياضيين.</p>
+        <p class="fr" hidden>Amovibles pour manger et faire du sport.</p></div>
+      <div class="go">←</div>
+    </a>
+    <a class="row" href="https://wa.me/213671523654">
+      <div class="n">04</div>
+      <div><h3 class="ar">تقويم الأطفال</h3><h3 class="fr" hidden>Orthodontie enfant</h3>
+        <p class="ar">من 7 سنين، بجلسات قصيرة وبأسلوب يخفّف الخوف.</p>
+        <p class="fr" hidden>Dès 7 ans, séances courtes et rassurantes.</p></div>
+      <div class="go">←</div>
+    </a>
+  </div>
+</div></section>
+
+<section class="doc" id="doc"><div class="wrap dgrid">
+  <div class="photo">
+    <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+  </div>
+  <div>
+    <h2 class="ar">د. أمينة بن يوسف — أخصائية تقويم</h2><h2 class="fr" hidden>Dr. Amina Benyoucef — Orthodontiste</h2>
+    <p class="ar">12 سنة في العلاج التقويمي، تخرّجت من جامعة الجزائر وتكوّنت في ليون. تخدم على مبدأ: المريض يفهم قبل ما يوافق.</p>
+    <p class="fr" hidden>12 ans en orthodontie, diplômée de l'Université d'Alger et formée à Lyon. Sa règle : le patient comprend avant de consentir.</p>
+    <div class="badges">
+      <span class="badge ar">شهادة تقويم</span><span class="badge fr" hidden>Spécialité orthodontie</span>
+      <span class="badge ar">تكوين ليون</span><span class="badge fr" hidden>Formation Lyon</span>
+      <span class="badge ar">عربية · فرنسية</span><span class="badge fr" hidden>Arabe · Français</span>
+    </div>
+  </div>
+</div></section>
+
+<section class="info" id="info"><div class="wrap igrid">
+  <div class="card">
+    <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7490" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      <span class="ar">أوقات العمل</span><span class="fr" hidden>Horaires</span></h3>
+    <div class="line"><b class="ar">الأحد — الخميس</b><b class="fr" hidden>Dimanche — Jeudi</b><span class="hi"><span class="telnum" dir="ltr">09:00 — 18:00</span></span></div>
+    <div class="line"><b class="ar">السبت</b><b class="fr" hidden>Samedi</b><span><span class="telnum" dir="ltr">09:00 — 14:00</span></span></div>
+    <div class="line"><b class="ar">الجمعة</b><b class="fr" hidden>Vendredi</b><span class="ar">مغلق</span><span class="fr" hidden>Fermé</span></div>
+    <div class="line"><b class="ar">الهاتف</b><b class="fr" hidden>Téléphone</b><span class="hi"><span class="telnum" dir="ltr">0671 52 36 54</span></span></div>
+    <div class="line"><b class="ar">العنوان</b><b class="fr" hidden>Adresse</b><span class="ar">شارع دحماني، حيدرة</span><span class="fr" hidden>Rue Dahmani, Hydra</span></div>
+  </div>
+  <div class="map"><div class="mapin">
+    <div class="dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+    <span class="ar">خريطة Google — حيدرة</span><span class="fr" hidden>Google Maps — Hydra</span>
+  </div></div>
+</div></section>
+
+<section class="faq"><div class="wrap acc">
+  <details open>
+    <summary><span class="ar">قداش يدوم التقويم؟</span><span class="fr" hidden>Combien de temps dure un traitement ?</span></summary>
+    <p class="ar">من 12 إلى 24 شهر حسب الحالة. المدة بالضبط تتعرف بعد التصوير، ونكتبها لك في الخطة.</p>
+    <p class="fr" hidden>De 12 à 24 mois selon le cas. La durée exacte est écrite dans le plan après imagerie.</p>
+  </details>
+  <details>
+    <summary><span class="ar">واش يوجع؟</span><span class="fr" hidden>Est-ce douloureux ?</span></summary>
+    <p class="ar">أول 3 أيام تحسّ بشد خفيف، من بعد يتعوّد الفم. نعطيك حاجة للوجيعة كي تحتاج.</p>
+    <p class="fr" hidden>Une tension légère les 3 premiers jours, puis ça s'atténue.</p>
+  </details>
+  <details>
+    <summary><span class="ar">واش تقبلو الدفع بالتقسيط؟</span><span class="fr" hidden>Paiement échelonné ?</span></summary>
+    <p class="ar">نعم، بالجلسة — تدفع كي تجي، بلا ما تخلص كلشي في الأول.</p>
+    <p class="fr" hidden>Oui, séance par séance.</p>
+  </details>
+</div></section>
+
+<div class="wrap"><div class="band">
+  <div><h2 class="ar">تبدأ بجلسة فحص 30 دقيقة</h2><h2 class="fr" hidden>Commencez par un bilan de 30 min</h2>
+    <p class="ar">تخرج بالخطة والثمن مكتوبين — بلا التزام.</p><p class="fr" hidden>Vous repartez avec le plan et le devis écrits.</p></div>
+  <a class="btn" href="https://wa.me/213671523654"><span class="ar">احجز الجلسة</span><span class="fr" hidden>Réserver</span></a>
+</div></div>
+
+<footer><div class="wrap">
+  <span>عيادة سمايل · حيدرة — الجزائر</span><span class="madeby"><svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0f766e"/><path d="M20 9c-2.4 0-3.2 1.1-4.9 1.1S13 9.4 12.1 10.6c-1.4 1.9-1 5 .1 7.6.8 1.8 1.1 2.7 1.3 4.4.3 2.2.7 6.1 2.5 6.1 1.7 0 1.5-3.5 2.2-5 .4-1.1 1.1-1.8 2.4-1.8s2 .7 2.4 1.8c.7 1.5.5 5 2.2 5 1.8 0 2.2-3.9 2.5-6.1.2-1.7.5-2.6 1.3-4.4 1.1-2.6 1.5-5.7.1-7.6C27 9.4 25.9 10.1 24.9 10.1S22.4 9 20 9Z" fill="#fff"/><circle cx="31" cy="10" r="4.5" fill="#22d3ee"/></svg><span><b>SiteTabib</b><i>مواقع عيادات الأسنان</i></span></span>
+</div></footer>
+
+<a class="wa" href="https://wa.me/213671523654"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.6.1-1.3 0-2.6-.6-2.2-1-3.6-3.3-3.7-3.4-.2-.2-.9-1.2-.9-2.3s.6-1.6.8-1.9c.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2.1.4 0 .6l-.4.5c-.2.2-.3.3-.1.6.3.5.7 1 1.2 1.4.6.5 1.1.8 1.4.9.3.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.5.2.5.3.5.5s0 .8-.2 1.4Z"/></svg></a>
+
+<script>
+/* داخل المعاينة: الروابط الداخلية تتفتح في نفس الإطار بدل نافذة جديدة */
+if (window.top !== window.self) {
+  document.querySelectorAll('a[target="_blank"]').forEach(function(a){
+    var h = a.getAttribute('href') || '';
+    if (h.indexOf('//') === -1 && h.indexOf('wa.me') === -1) a.removeAttribute('target');
+  });
+}
+
+var fr=false;
+function tg(){
+  fr=!fr;
+  document.querySelectorAll('.ar').forEach(function(e){e.hidden=fr});
+  document.querySelectorAll('.fr').forEach(function(e){e.hidden=!fr});
+  document.documentElement.lang=fr?'fr':'ar';
+  document.documentElement.dir=fr?'ltr':'rtl';
+  document.querySelector('.lang').textContent=fr?'AR':'FR';
+}
+</script>
+<script>
+/* المعاينة داخل إطار محمي: الروابط الخارجية تتبلوكى → ننسخ الرقم ونوضّح */
+function __waToast(msg){
+  var d=document.getElementById('__watoast');
+  if(!d){
+    d=document.createElement('div'); d.id='__watoast';
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:18px;z-index:99999;background:#2f5d50;color:#f4efe6;padding:14px 16px;border-radius:14px;font:600 14px/1.5 Tahoma,sans-serif;direction:rtl;box-shadow:0 12px 30px rgba(0,0,0,.35);display:none';
+    document.body.appendChild(d);
+  }
+  d.textContent=msg; d.style.display='block';
+  clearTimeout(window.__wat);
+  window.__wat=setTimeout(function(){d.style.display='none'},5200);
+}
+if (window.top !== window.self) {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"], a[href^="tel:"], a[href^="mailto:"]');
+    if (!a) return;
+    e.preventDefault();
+    var href = a.getAttribute('href');
+    var w = null;
+    try { w = window.open(href, '_blank'); } catch (err) {}
+    if (w && !w.closed) return;
+    if (href.indexOf('wa.me') > -1) {
+      try { navigator.clipboard.writeText('0671523654'); } catch (err) {}
+      __waToast('المعاينة ما تخلّيش واتساب يتحل. الرقم: 0671 52 36 54 — تنسخ، افتح واتساب والصقو.');
+    } else {
+      __waToast('الرابط: ' + href);
+    }
+  }, true);
+}
+</script>
+<script>
+/* زر رجوع يبان غير داخل المعاينة */
+if (window.top !== window.self) {
+  var __b=document.createElement('a');
+  __b.href='#'; __b.textContent='← رجوع';
+  __b.style.cssText='position:fixed;top:10px;inset-inline-start:10px;z-index:999999;background:#2f5d50;color:#f7f2e9;padding:9px 15px;border-radius:99px;font:800 13px Cairo,Tahoma,sans-serif;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.28)';
+  __b.onclick=function(e){e.preventDefault();history.back();};
+  document.body.appendChild(__b);
+}
+</script>
+<script>
+/* فتح النموذج بالفرنسية مباشرة: ?lang=fr */
+if (/[?&]lang=fr/.test(location.search)) { try { tg(); } catch(e) {} }
+</script>
+</body></html>

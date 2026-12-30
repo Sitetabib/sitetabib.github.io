@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinique Ennour — عيادة النور لطب الأسنان | حسين داي</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTQiIGZpbGw9IiMxNzgzNmYiLz48cGF0aCBkPSJNMjQgMTNjLTIuNiAwLTMuNCAxLTUuMiAxcy0zLjItLjItNC4xIDEuMmMtMS41IDIuMy0xIDUuOS4yIDguOC44IDIgMS4yIDMgMS40IDQuOS4zIDIuNC43IDUuNSAyLjQgNS41IDEuNyAwIDEuNS0zLjYgMi4yLTUuMi41LTEuMSAxLjItMS45IDIuOC0xLjlzMi4zLjggMi44IDEuOWMuNyAxLjYuNSA1LjIgMi4yIDUuMiAxLjcgMCAyLjEtMy4xIDIuNC01LjUuMi0xLjkuNi0yLjkgMS40LTQuOSAxLjItMi45IDEuNy02LjUuMi04LjgtLjktMS40LTIuMS0xLjItNC4xLTEuMnMtMi42LTEtNS4yLTFaIiBmaWxsPSIjZmZmIi8+PC9zdmc+">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --pri:#17836f; --pri-d:#0f5f51; --mint:#e8f5f1; --acc:#f0a92c;
+  --ink:#122a26; --gray:#5e7570; --line:#e4edea; --bg:#fbfdfc;
+}
+body{font-family:"Segoe UI",system-ui,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.25;font-weight:800;letter-spacing:-.3px}
+a{text-decoration:none;color:inherit}
+[hidden]{display:none!important}
+.num,.telnum{unicode-bidi:isolate;direction:ltr;display:inline-block}
+
+/* topbar */
+.top{background:var(--ink);color:#c9ded9;font-size:12.5px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:38px}
+.top .l{display:flex;gap:18px;align-items:center}
+.top b{color:#fff}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:#fffffff5;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:26px;height:78px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .m{width:46px;height:46px;flex:none;display:block}
+.brand .wn{display:block;font-size:16.5px;font-weight:900;line-height:1.2;letter-spacing:.01em}
+.brand small{display:block;font-size:11px;color:var(--gray);font-weight:700}
+nav{display:flex;gap:22px;font-size:14.5px;font-weight:700;color:var(--gray)}
+nav a:hover{color:var(--pri)}
+.hact{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:12px;font-weight:800;font-size:14px;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.18s}
+.b1{background:var(--pri);color:#fff;box-shadow:0 10px 22px #17836f33}
+.b1:hover{background:var(--pri-d)}
+.b2{background:#fff;color:var(--pri);border-color:var(--line)}
+.lang{background:var(--mint);color:var(--pri);border:0;font-weight:900;font-size:12.5px;padding:10px 13px;border-radius:10px;cursor:pointer;font-family:inherit}
+
+/* hero */
+.hero{padding:60px 0 70px;background:
+  radial-gradient(700px 400px at 88% 0%, #e8f5f1 0%, transparent 65%),
+  radial-gradient(520px 340px at 0% 100%, #f5fbf9 0%, transparent 60%)}
+.hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--pri);font-weight:800;font-size:12.5px;padding:7px 16px;border-radius:99px;margin-bottom:18px}
+.hero h1{font-size:clamp(27px,3.5vw,42px);margin-bottom:16px;text-wrap:balance}
+.hero h1 span{color:var(--pri)}
+.hero p{color:var(--gray);font-size:16.5px;max-width:520px;margin-bottom:26px}
+.hbtns{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.trust{display:flex;gap:26px;flex-wrap:wrap}
+.trust div{font-size:13px;color:var(--gray);display:flex;align-items:center;gap:8px}
+.trust b{font-size:17px;color:var(--ink);font-weight:900}
+
+/* booking card */
+.bcard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 26px 60px #122a2612}
+.bcard h3{font-size:15.5px;margin-bottom:4px}
+.bcard .sub{font-size:12.5px;color:var(--gray);margin-bottom:16px}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+.day{border:1px solid var(--line);border-radius:12px;padding:9px 4px;text-align:center;font-size:12.5px;font-weight:800;color:var(--gray);cursor:pointer;transition:.15s}
+.day.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.day small{display:block;font-size:10.5px;font-weight:700;opacity:.8}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.slot{border:1px solid var(--line);border-radius:10px;padding:8px 4px;text-align:center;font-size:12.5px;font-weight:800;cursor:pointer;transition:.15s}
+.slot:hover{border-color:var(--pri);color:var(--pri)}
+.slot.off{color:#b6c4c0;text-decoration:line-through;cursor:not-allowed;background:#fafcfc}
+.bcard .note{font-size:11.5px;color:var(--gray);text-align:center;margin-top:10px}
+
+/* strip */
+.strip{background:var(--ink);color:#dfeeea}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:22px 24px}
+.strip div{text-align:center;font-size:12.5px;opacity:.92}
+.strip b{display:block;font-size:19px;color:#fff;font-weight:900}
+
+/* sections */
+section.blk{padding:74px 0}
+.head{text-align:center;max-width:620px;margin:0 auto 42px}
+.head .eb{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.16em;color:var(--pri);background:var(--mint);padding:5px 14px;border-radius:99px;margin-bottom:12px;text-transform:uppercase}
+.head h2{font-size:clamp(23px,3.2vw,34px);margin-bottom:10px}
+.head p{color:var(--gray);font-size:15px}
+
+.svc{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:24px;transition:.2s}
+.card:hover{border-color:#bfe0d7;box-shadow:0 16px 34px #122a260e;transform:translateY(-3px)}
+.card .ic{width:46px;height:46px;border-radius:13px;background:var(--mint);color:var(--pri);display:grid;place-items:center;margin-bottom:14px}
+.card h3{font-size:16.5px;margin-bottom:6px}
+.card p{font-size:14px;color:var(--gray)}
+
+/* doctor */
+.doc{display:grid;grid-template-columns:.85fr 1.15fr;gap:46px;align-items:center}
+.dphoto{aspect-ratio:1/1.05;border-radius:24px;background:linear-gradient(150deg,#cfeae2,#eef8f5);display:grid;place-items:center;color:#9dc4ba;border:1px solid var(--line);position:relative}
+.dphoto .tagp{position:absolute;bottom:14px;inset-inline:14px;background:#fff;border-radius:14px;padding:10px 14px;font-size:12.5px;font-weight:800;color:var(--ink);box-shadow:0 10px 24px #122a2614}
+.doc h2{font-size:clamp(22px,2.9vw,32px);margin-bottom:12px}
+.doc p{color:var(--gray);font-size:15.5px;margin-bottom:20px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{font-size:12.5px;font-weight:700;background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:99px;color:var(--pri)}
+
+/* faq */
+.faq{background:#fff;border-block:1px solid var(--line)}
+.acc{max-width:780px;margin:0 auto}
+details{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px;background:var(--bg)}
+summary{font-weight:800;font-size:15px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--pri);font-weight:900;font-size:17px}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--gray);font-size:14.5px}
+
+/* appointment */
+.appt{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+.form h3{font-size:18px;margin-bottom:6px}
+.form .sub{font-size:13px;color:var(--gray);margin-bottom:18px}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12px;font-weight:800;color:var(--gray);margin-bottom:6px}
+.field input,.field select{width:100%;border:1px solid var(--line);background:var(--bg);border-radius:11px;padding:12px 14px;font-family:inherit;font-size:14.5px;color:var(--ink);outline:none;transition:.15s}
+.field input:focus,.field select:focus{border-color:var(--pri);background:#fff}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form .btn{width:100%;margin-top:6px;padding:14px}
+.fnote{font-size:11.5px;color:var(--gray);text-align:center;margin-top:10px}
+.side{display:grid;gap:16px;align-content:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.panel h3{font-size:16px;margin-bottom:14px}
+.hr{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.hr:last-child{border:0}
+.map{border-radius:16px;min-height:170px;border:1px solid var(--line);display:grid;place-items:center;text-align:center;font-size:13px;font-weight:800;color:var(--gray);
+  background:repeating-linear-gradient(0deg,#eef6f4 0 1px,transparent 1px 34px),repeating-linear-gradient(90deg,#eef6f4 0 1px,transparent 1px 34px),#f8fcfb}
+.map .pin{width:46px;height:46px;border-radius:50%;background:var(--pri);color:#fff;display:grid;place-items:center;margin:0 auto 10px;box-shadow:0 0 0 9px #17836f18}
+
+/* cta band */
+.band{background:linear-gradient(125deg,var(--pri),#25a68c);border-radius:24px;color:#fff;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.band h2{font-size:clamp(21px,2.7vw,29px);margin-bottom:5px}
+.band p{opacity:.94;font-size:14.5px}
+.band .btn{background:#fff;color:var(--pri-d)}
+
+footer{background:var(--ink);color:#a9c4bd;padding:30px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.madeby{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:#cfe3de}
+.madeby b{display:block;font-size:13.5px;line-height:1.2}
+.madeby i{display:block;font-style:normal;font-size:10.5px;opacity:.65;line-height:1.3}
+
+/* mobile bar */
+.mbar{display:none;position:fixed;bottom:0;inset-inline:0;background:#fff;border-top:1px solid var(--line);z-index:60;padding:8px 10px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+.mbar .in{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px}
+.mbar a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:800;color:var(--gray);padding:6px 0;border-radius:10px}
+.mbar a.hi{background:var(--pri);color:#fff}
+@media(max-width:900px){
+  .hgrid,.doc,.appt,.sgrid,.frow{grid-template-columns:1fr}
+  nav{display:none}
+  .strip .wrap{grid-template-columns:1fr 1fr;gap:16px}
+  .mbar{display:block}
+  body{padding-bottom:74px}
+  .hero{padding:36px 0 48px}
+  section.blk{padding:52px 0}
+  .top .wrap{justify-content:center}
+  .top .l{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <div class="l">
+    <span><span class="ar">الأحد — الخميس</span><span class="fr" hidden>Dim — Jeu</span> · <span class="telnum" dir="ltr">09:00 — 18:00</span></span>
+    <span class="ar">حسين داي — الجزائر العاصمة</span><span class="fr" hidden>Hussein Dey — Alger</span>
+  </div>
+  <span><span class="ar">احجز بالهاتف: </span><span class="fr" hidden>Par téléphone : </span><b class="telnum" dir="ltr">0671 52 36 54</b></span>
+</div></div>
+
+<header><div class="wrap bar">
+  <a class="brand" href="#">
+    <span class="m">
+      <svg width="46" height="46" viewBox="0 0 48 48" fill="none">
+        <rect width="48" height="48" rx="14" fill="#17836f"/>
+        <path d="M24 13c-2.6 0-3.4 1-5.2 1s-3.2-.2-4.1 1.2c-1.5 2.3-1 5.9.2 8.8.8 2 1.2 3 1.4 4.9.3 2.4.7 5.5 2.4 5.5 1.7 0 1.5-3.6 2.2-5.2.5-1.1 1.2-1.9 2.8-1.9s2.3.8 2.8 1.9c.7 1.6.5 5.2 2.2 5.2 1.7 0 2.1-3.1 2.4-5.5.2-1.9.6-2.9 1.4-4.9 1.2-2.9 1.7-6.5.2-8.8-.9-1.4-2.1-1.2-4.1-1.2s-2.6-1-5.2-1Z" fill="#fff"/>
+        <circle cx="34" cy="14" r="4.2" fill="#f0a92c"/>
+      </svg>
+    </span>
+    <span><b class="wn">Clinique Ennour</b>
+      <small class="ar">عيادة طب وجراحة الأسنان</small><small class="fr" hidden>Cabinet dentaire</small></span>
+  </a>
+  <nav>
+    <a href="#svc"><span class="ar">الخدمات</span><span class="fr" hidden>Soins</span></a>
+    <a href="#doc"><span class="ar">الطبيب</span><span class="fr" hidden>Le praticien</span></a>
+    <a href="#faq"><span class="ar">الأسئلة</span><span class="fr" hidden>FAQ</span></a>
+    <a href="#appt"><span class="ar">المواعيد</span><span class="fr" hidden>Rendez-vous</span></a>
+  </nav>
+  <div class="hact">
+    <button class="lang" onclick="tg()">FR</button>
+    <a class="btn b1" href="#appt"><span class="ar">احجز موعد</span><span class="fr" hidden>Prendre RDV</span></a>
+  </div>
+</div></header>
+
+<section class="hero"><div class="wrap hgrid">
+  <div>
+    <span class="pill">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      <span class="ar">مواعيد متاحة هذا الأسبوع</span><span class="fr" hidden>Créneaux disponibles cette semaine</span>
+    </span>
+    <h1 class="ar">عيادة أسنان <span>قريبة منك</span>، والمريض يحجز في دقيقة</h1>
+    <h1 class="fr" hidden>Un cabinet dentaire <span>proche de vous</span>, réservation en une minute</h1>
+    <p class="ar">علاج، تجميل، وتقويم — بمواعيد محترمة وثمن يتقالك قبل ما تبدا.</p>
+    <p class="fr" hidden>Soins, esthétique et orthodontie — horaires respectés, devis annoncé avant de commencer.</p>
+    <div class="hbtns">
+      <a class="btn b1" href="https://wa.me/213671523654"><span class="ar">احجز على واتساب</span><span class="fr" hidden>Réserver sur WhatsApp</span></a>
+      <a class="btn b2" href="tel:+213671523654"><span class="ar">اتصل بنا</span><span class="fr" hidden>Nous appeler</span></a>
+    </div>
+    <div class="trust">
+      <div><b>4.8</b><span class="ar">تقييم Google</span><span class="fr" hidden>Note Google</span></div>
+      <div><b>+9</b><span class="ar">سنين خبرة</span><span class="fr" hidden>ans d'expérience</span></div>
+      <div><b>AR/FR</b><span class="ar">لغتين</span><span class="fr" hidden>Bilingue</span></div>
+    </div>
+  </div>
+
+  <div class="bcard">
+    <h3 class="ar">احجز في 3 ضغطات</h3><h3 class="fr" hidden>Réservez en 3 clics</h3>
+    <div class="sub ar">اختار اليوم والساعة، ونأكدو لك على واتساب.</div>
+    <div class="sub fr" hidden>Choisissez un jour et une heure, confirmation sur WhatsApp.</div>
+    <div class="days">
+      <div class="day on"><span class="ar">اليوم</span><span class="fr" hidden>Auj.</span><small><span class="telnum" dir="ltr">09:00</span></small></div>
+      <div class="day"><span class="ar">غداً</span><span class="fr" hidden>Demain</span><small><span class="telnum" dir="ltr">10:30</span></small></div>
+      <div class="day"><span class="ar">الخميس</span><span class="fr" hidden>Jeudi</span><small><span class="telnum" dir="ltr">14:00</span></small></div>
+    </div>
+    <div class="slots">
+      <span class="slot off"><span class="telnum" dir="ltr">09:00</span></span>
+      <span class="slot"><span class="telnum" dir="ltr">10:30</span></span>
+      <span class="slot"><span class="telnum" dir="ltr">11:15</span></span>
+      <span class="slot"><span class="telnum" dir="ltr">14:00</span></span>
+      <span class="slot off"><span class="telnum" dir="ltr">15:30</span></span>
+      <span class="slot"><span class="telnum" dir="ltr">16:45</span></span>
+    </div>
+    <a class="btn b1" style="width:100%" href="#appt"><span class="ar">كمّل الحجز</span><span class="fr" hidden>Continuer</span></a>
+    <div class="note ar">بلا تسجيل، بلا تطبيق — غير الاسم والرقم.</div>
+    <div class="note fr" hidden>Sans inscription, juste nom et téléphone.</div>
+  </div>
+</div></section>
+
+<div class="strip"><div class="wrap">
+  <div><b>+2400</b><span class="ar">مريض</span><span class="fr" hidden>patients</span></div>
+  <div><b>24h</b><span class="ar">تأكيد الموعد</span><span class="fr" hidden>confirmation</span></div>
+  <div><b>100%</b><span class="ar">تعقيم</span><span class="fr" hidden>stérilisation</span></div>
+  <div><b>AR/FR</b><span class="ar">عربي وفرنسي</span><span class="fr" hidden>arabe &amp; français</span></div>
+</div></div>
+
+<section class="blk svc" id="svc"><div class="wrap">
+  <div class="head">
+    <span class="eb"><span class="ar">الخدمات</span><span class="fr" hidden>Soins</span></span>
+    <h2 class="ar">كل العلاج في بلاصة وحدة</h2><h2 class="fr" hidden>Tous les soins au même endroit</h2>
+    <p class="ar">اضغط على الخدمة اللي تهمّك، ونشرحو لك الخطوات والثمن.</p>
+    <p class="fr" hidden>Cliquez sur le soin qui vous concerne.</p>
+  </div>
+  <div class="sgrid">
+    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s8-4 8-10V5l-8-3-8 3v6c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <h3 class="ar">فحص وعلاج التسوس</h3><h3 class="fr" hidden>Bilan &amp; caries</h3>
+      <p class="ar">حشوة في جلسة وحدة، بلا وجيعة وبلا انتظار.</p><p class="fr" hidden>Soin en une séance, sans douleur.</p></div>
+    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+      <h3 class="ar">تنظيف الجير</h3><h3 class="fr" hidden>Détartrage</h3>
+      <p class="ar">جلسة 30 دقيقة ترجّع اللون والراحة، مرة في السنة.</p><p class="fr" hidden>Séance de 30 min, une fois par an.</p></div>
+    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/></svg></div>
+      <h3 class="ar">تبييض الأسنان</h3><h3 class="fr" hidden>Blanchiment</h3>
+      <p class="ar">تبييض في العيادة، نتيجة باينة من الجلسة الأولى.</p><p class="fr" hidden>Résultat visible dès la première séance.</p></div>
+    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-2.2 0-3 1-4.5 1S5 3.4 4.2 4.5C2.9 6.2 3.3 9 4.3 11.4c.7 1.6 1 2.5 1.2 4 .3 2 .6 5.6 2.3 5.6 1.6 0 1.4-3.2 2-4.6.4-1 1-1.6 2.2-1.6s1.8.6 2.2 1.6c.6 1.4.4 4.6 2 4.6 1.7 0 2-3.6 2.3-5.6.2-1.5.5-2.4 1.2-4 1-2.4 1.4-5.2.1-6.9C19 3.4 18 4 16.5 4S14.2 3 12 3Z"/></svg></div>
+      <h3 class="ar">زرع وتيجان</h3><h3 class="fr" hidden>Implants &amp; couronnes</h3>
+      <p class="ar">زرعة أو تاج زيركون بقياسات دقيقة.</p><p class="fr" hidden>Implants et zircone sur mesure.</p></div>
+    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></div>
+      <h3 class="ar">تقويم الأسنان</h3><h3 class="fr" hidden>Orthodontie</h3>
+      <p class="ar">معدني ولا شفاف، مع متابعة شهرية.</p><p class="fr" hidden>Métallique ou transparent, suivi mensuel.</p></div>
+    <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 20s-7-4.3-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.7-7 9-7 9Z"/></svg></div>
+      <h3 class="ar">أسنان الأطفال</h3><h3 class="fr" hidden>Enfants</h3>
+      <p class="ar">جلسات قصيرة، والوالدين يقعدو مع الطفل.</p><p class="fr" hidden>Séances courtes, parents présents.</p></div>
+  </div>
+</div></section>
+
+<section class="blk" id="doc"><div class="wrap doc">
+  <div class="dphoto">
+    <svg width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+    <div class="tagp"><span class="ar">د. ياسين مرابط · جراح أسنان</span><span class="fr" hidden>Dr. Yacine Merabet · Dentiste</span></div>
+  </div>
+  <div>
+    <h2 class="ar">د. ياسين مرابط</h2><h2 class="fr" hidden>Dr. Yacine Merabet</h2>
+    <p class="ar">9 سنين في طب وجراحة الأسنان، تخرّج من جامعة بن يوسف بن خدة. يخدم بمبدأ واحد: المريض يعرف واش عندو وقداش قبل ما تبدا الجلسة.</p>
+    <p class="fr" hidden>9 ans en chirurgie dentaire, diplômé de l'Université Benyoucef Benkhedda. Un principe : le patient sait quoi et combien avant de commencer.</p>
+    <div class="chips">
+      <span class="chip ar">جراحة وتجميل</span><span class="chip fr" hidden>Chirurgie &amp; esthétique</span>
+      <span class="chip ar">زرع الأسنان</span><span class="chip fr" hidden>Implantologie</span>
+      <span class="chip ar">عربية · فرنسية</span><span class="chip fr" hidden>Arabe · Français</span>
+    </div>
+    <a class="btn b2" href="#appt"><span class="ar">شوف المواعيد المتاحة</span><span class="fr" hidden>Voir les créneaux</span></a>
+  </div>
+</div></section>
+
+<section class="blk faq" id="faq"><div class="wrap">
+  <div class="head">
+    <span class="eb"><span class="ar">الأسئلة</span><span class="fr" hidden>FAQ</span></span>
+    <h2 class="ar">أسئلة يتكرّرو كل نهار</h2><h2 class="fr" hidden>Les questions les plus fréquentes</h2>
+  </div>
+  <div class="acc">
+    <details open><summary><span class="ar">قداش يدوم الموعد الأول؟</span><span class="fr" hidden>Combien de temps dure le premier RDV ?</span></summary>
+      <p class="ar">20 إلى 30 دقيقة: فحص كامل، تصوير إذا لزم، وخطة علاج مكتوبة بالثمن.</p>
+      <p class="fr" hidden>20 à 30 min : examen, imagerie si besoin, plan de traitement chiffré.</p></details>
+    <details><summary><span class="ar">واش تقبلو الضمان الاجتماعي؟</span><span class="fr" hidden>Acceptez-vous la sécurité sociale ?</span></summary>
+      <p class="ar">نعم، نعطيوك ورقة العلاج باش تخلّص جزء من المصاريف.</p>
+      <p class="fr" hidden>Oui, feuille de soins remise pour le remboursement.</p></details>
+    <details><summary><span class="ar">واش لازم نحجز ولا نقدر نجي مباشرة؟</span><span class="fr" hidden>Faut-il réserver ?</span></summary>
+      <p class="ar">الحجز أحسن — نضمنو لك بلاصة، وما تستنّاش في القاعة.</p>
+      <p class="fr" hidden>La réservation vous garantit un créneau.</p></details>
+    <details><summary><span class="ar">وين راكم بالضبط؟</span><span class="fr" hidden>Où êtes-vous exactement ?</span></summary>
+      <p class="ar">شارع طرابلس، حسين داي — قدام محطة الترامواي، فيها باركينغ.</p>
+      <p class="fr" hidden>Rue de Tripoli, Hussein Dey — face au tram, parking disponible.</p></details>
+  </div>
+</div></section>
+
+<section class="blk" id="appt"><div class="wrap">
+  <div class="head">
+    <span class="eb"><span class="ar">المواعيد</span><span class="fr" hidden>Rendez-vous</span></span>
+    <h2 class="ar">احجز بلاصتك</h2><h2 class="fr" hidden>Réservez votre créneau</h2>
+    <p class="ar">عمّر الاسم والرقم، والحجز يوصلنا مباشرة على واتساب.</p>
+    <p class="fr" hidden>Remplissez le formulaire, il arrive directement sur WhatsApp.</p>
+  </div>
+  <div class="appt">
+    <form class="form" onsubmit="return sendWa(event)">
+      <h3 class="ar">فورم الحجز</h3><h3 class="fr" hidden>Formulaire</h3>
+      <div class="sub ar">الرد في أقل من ساعة في أوقات العمل.</div>
+      <div class="sub fr" hidden>Réponse en moins d'une heure aux horaires d'ouverture.</div>
+      <div class="frow">
+        <div class="field"><label><span class="ar">الاسم</span><span class="fr" hidden>Nom</span></label>
+          <input id="f-name" required placeholder="الاسم واللقب"></div>
+        <div class="field"><label><span class="ar">الهاتف</span><span class="fr" hidden>Téléphone</span></label>
+          <input id="f-tel" required placeholder="05 / 06 / 07 ..."></div>
+      </div>
+      <div class="frow">
+        <div class="field"><label><span class="ar">الخدمة</span><span class="fr" hidden>Soin</span></label>
+          <select id="f-svc">
+            <option>فحص وعلاج</option><option>تنظيف الجير</option><option>تبييض</option>
+            <option>زرع وتيجان</option><option>تقويم</option><option>أسنان الأطفال</option>
+          </select></div>
+        <div class="field"><label><span class="ar">النهار المفضّل</span><span class="fr" hidden>Jour souhaité</span></label>
+          <input id="f-day" type="date"></div>
+      </div>
+      <button class="btn b1" type="submit">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.6.1-1.3 0-2.6-.6-2.2-1-3.6-3.3-3.7-3.4-.2-.2-.9-1.2-.9-2.3s.6-1.6.8-1.9c.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2.1.4 0 .6l-.4.5c-.2.2-.3.3-.1.6.3.5.7 1 1.2 1.4.6.5 1.1.8 1.4.9.3.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.5.2.5.3.5.5s0 .8-.2 1.4Z"/></svg>
+        <span class="ar">أرسل الحجز على واتساب</span><span class="fr" hidden>Envoyer sur WhatsApp</span>
+      </button>
+      <div class="fnote ar">المعلومات ما تنشرش، وتستعمل غير لتأكيد الموعد.</div>
+      <div class="fnote fr" hidden>Vos données servent uniquement à confirmer le RDV.</div>
+    </form>
+
+    <div class="side">
+      <div class="panel">
+        <h3 class="ar">أوقات العمل</h3><h3 class="fr" hidden>Horaires</h3>
+        <div class="hr"><b class="ar">الأحد — الخميس</b><b class="fr" hidden>Dim — Jeu</b><span class="telnum" dir="ltr">09:00 — 18:00</span></div>
+        <div class="hr"><b class="ar">السبت</b><b class="fr" hidden>Samedi</b><span class="telnum" dir="ltr">09:00 — 14:00</span></div>
+        <div class="hr"><b class="ar">الجمعة</b><b class="fr" hidden>Vendredi</b><span class="ar">مغلق</span><span class="fr" hidden>Fermé</span></div>
+        <div class="hr"><b class="ar">الهاتف</b><b class="fr" hidden>Téléphone</b><b class="telnum" dir="ltr">0671 52 36 54</b></div>
+      </div>
+      <div class="panel">
+        <h3 class="ar">العنوان</h3><h3 class="fr" hidden>Adresse</h3>
+        <div class="hr"><b class="ar">شارع طرابلس، حسين داي</b><b class="fr" hidden>Rue de Tripoli, Hussein Dey</b><span>Alger</span></div>
+        <div class="map">
+          <div><div class="pin"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <span class="ar">خريطة Google — حسين داي</span><span class="fr" hidden>Google Maps — Hussein Dey</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="blk" style="padding-top:0"><div class="wrap"><div class="band">
+  <div><h2 class="ar">وجع سن ما يستنّاش</h2><h2 class="fr" hidden>Une rage de dents n'attend pas</h2>
+    <p class="ar">عيّط ولا ابعث على واتساب — نلقاو لك أقرب بلاصة.</p>
+    <p class="fr" hidden>Appelez ou écrivez sur WhatsApp.</p></div>
+  <a class="btn" href="https://wa.me/213671523654"><span class="ar">واتساب</span><span class="fr" hidden>WhatsApp</span></a>
+</div></div></section>
+
+<footer><div class="wrap">
+  <span>Clinique Ennour · Hussein Dey, Alger</span>
+  <span class="madeby">
+    <svg width="30" height="30" viewBox="0 0 160 160" aria-label="SiteTabib"><rect x="0.75" y="0.75" width="158.5" height="158.5" rx="41" fill="#f7fbfa"/><path d="M112 44C86 27 50 39 50 62c0 23 60 20 60 43 0 21-32 33-60 16" stroke="#0f2b33" stroke-width="13" stroke-linecap="round" fill="none"/><circle cx="112" cy="44" r="10" fill="#f7fbfa" stroke="#16b79b" stroke-width="8"/><circle cx="50" cy="121" r="10" fill="#f7fbfa" stroke="#16b79b" stroke-width="8"/><circle cx="81" cy="83" r="7" fill="#f7fbfa" stroke="#16b79b" stroke-width="6"/></svg>
+    <span><b>SiteTabib</b><i>مواقع عيادات الأسنان</i></span>
+  </span>
+</div></footer>
+
+<div class="mbar"><div class="in">
+  <a href="tel:+213671523654">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+    <span class="ar">اتصال</span><span class="fr" hidden>Appeler</span></a>
+  <a href="https://wa.me/213671523654">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Z"/></svg>
+    WhatsApp</a>
+  <a class="hi" href="#appt">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+    <span class="ar">احجز</span><span class="fr" hidden>Réserver</span></a>
+</div></div>
+
+<script>
+/* داخل المعاينة: الروابط الداخلية تتفتح في نفس الإطار بدل نافذة جديدة */
+if (window.top !== window.self) {
+  document.querySelectorAll('a[target="_blank"]').forEach(function(a){
+    var h = a.getAttribute('href') || '';
+    if (h.indexOf('//') === -1 && h.indexOf('wa.me') === -1) a.removeAttribute('target');
+  });
+}
+
+var fr=false;
+function tg(){
+  fr=!fr;
+  document.querySelectorAll('.ar').forEach(function(e){e.hidden=fr});
+  document.querySelectorAll('.fr').forEach(function(e){e.hidden=!fr});
+  document.documentElement.lang=fr?'fr':'ar';
+  document.documentElement.dir=fr?'ltr':'rtl';
+  document.querySelector('.lang').textContent=fr?'AR':'FR';
+}
+document.querySelectorAll('.day').forEach(function(d){
+  d.addEventListener('click',function(){
+    document.querySelectorAll('.day').forEach(function(x){x.classList.remove('on')});
+    d.classList.add('on');
+  });
+});
+function sendWa(e){
+  e.preventDefault();
+  var n=document.getElementById('f-name').value.trim();
+  var t=document.getElementById('f-tel').value.trim();
+  var s=document.getElementById('f-svc').value;
+  var d=document.getElementById('f-day').value;
+  var msg='حجز موعد جديد%0A'+'الاسم: '+n+'%0A'+'الهاتف: '+t+'%0A'+'الخدمة: '+s+(d?'%0A'+'النهار: '+d:'');
+  window.open('https://wa.me/213671523654?text='+msg,'_blank');
+  return false;
+}
+</script>
+<script>
+/* المعاينة داخل إطار محمي: الروابط الخارجية تتبلوكى → ننسخ الرقم ونوضّح */
+function __waToast(msg){
+  var d=document.getElementById('__watoast');
+  if(!d){
+    d=document.createElement('div'); d.id='__watoast';
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:18px;z-index:99999;background:#2f5d50;color:#f4efe6;padding:14px 16px;border-radius:14px;font:600 14px/1.5 Tahoma,sans-serif;direction:rtl;box-shadow:0 12px 30px rgba(0,0,0,.35);display:none';
+    document.body.appendChild(d);
+  }
+  d.textContent=msg; d.style.display='block';
+  clearTimeout(window.__wat);
+  window.__wat=setTimeout(function(){d.style.display='none'},5200);
+}
+if (window.top !== window.self) {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"], a[href^="tel:"], a[href^="mailto:"]');
+    if (!a) return;
+    e.preventDefault();
+    var href = a.getAttribute('href');
+    var w = null;
+    try { w = window.open(href, '_blank'); } catch (err) {}
+    if (w && !w.closed) return;
+    if (href.indexOf('wa.me') > -1) {
+      try { navigator.clipboard.writeText('0671523654'); } catch (err) {}
+      __waToast('المعاينة ما تخلّيش واتساب يتحل. الرقم: 0671 52 36 54 — تنسخ، افتح واتساب والصقو.');
+    } else {
+      __waToast('الرابط: ' + href);
+    }
+  }, true);
+}
+</script>
+<script>
+/* زر رجوع يبان غير داخل المعاينة */
+if (window.top !== window.self) {
+  var __b=document.createElement('a');
+  __b.href='#'; __b.textContent='← رجوع';
+  __b.style.cssText='position:fixed;top:10px;inset-inline-start:10px;z-index:999999;background:#2f5d50;color:#f7f2e9;padding:9px 15px;border-radius:99px;font:800 13px Cairo,Tahoma,sans-serif;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.28)';
+  __b.onclick=function(e){e.preventDefault();history.back();};
+  document.body.appendChild(__b);
+}
+</script>
+<script>
+/* فتح النموذج بالفرنسية مباشرة: ?lang=fr */
+if (/[?&]lang=fr/.test(location.search)) { try { tg(); } catch(e) {} }
+</script>
+</body></html>

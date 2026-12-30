@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJMZXMgUGV0aXRzIFNvdXJpcmVzIj4KPHBhdGggZD0iTTI0IDRjMTIuMiAwIDIwIDguMiAyMCAyMHMtNy44IDIwLTIwIDIwUzQgMzUuOCA0IDI0IDExLjggNCAyNCA0WiIgZmlsbD0iI2ZmYzk0ZCIgdHJhbnNmb3JtPSJyb3RhdGUoLTYgMjQgMjQpIi8+CjxjaXJjbGUgY3g9IjE4LjIiIGN5PSIyMSIgcj0iMi43IiBmaWxsPSIjM2EyMDE4Ii8+CjxjaXJjbGUgY3g9IjMwLjIiIGN5PSIyMSIgcj0iMi43IiBmaWxsPSIjM2EyMDE4Ii8+CjxwYXRoIGQ9Ik0xNS42IDI3LjhjMi4yIDQuOCAxNS4yIDQuOCAxNy40IDAiIHN0cm9rZT0iIzNhMjAxOCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+">
+<title>Les Petits Sourires — عيادة ابتسامة الصغار | باب الزوار</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --cream:#fffaf3; --ink:#3a2018; --gray:#8a6b5e;
+  --coral:#ef6f5a; --coral-d:#d4533f; --yellow:#ffc94d; --teal:#3fb5a6; --soft:#ffe9e2;
+}
+body{font-family:"Segoe UI",system-ui,Tahoma,sans-serif;background:var(--cream);color:var(--ink);line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.25;font-weight:800;letter-spacing:-.3px}
+a{text-decoration:none;color:inherit}
+[hidden]{display:none!important}
+
+/* header pill */
+header{padding:18px 0;position:sticky;top:0;z-index:40;background:var(--cream);}
+.hbar{display:flex;align-items:center;gap:16px;background:#fff;border:2px solid #ffe0d6;border-radius:22px;padding:10px 16px;box-shadow:0 10px 30px #ef6f5a14}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:15.5px}
+.brand .m{width:44px;height:44px;display:block;flex:none}
+.brand .wn{display:block;font-size:14.5px;font-weight:900;letter-spacing:-.2px;line-height:1.25}
+.brand small{display:block;font-size:11px;color:var(--gray);font-weight:700}
+.hact{margin-inline-start:auto;display:flex;align-items:center;gap:9px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:800;font-size:14px;border:0;cursor:pointer;font-family:inherit;transition:.18s}
+.b1{background:var(--coral);color:#fff;box-shadow:0 8px 20px #ef6f5a44}
+.b1:hover{background:var(--coral-d);transform:translateY(-1px)}
+.b2{background:var(--yellow);color:#5c3a00}
+.lang{background:var(--soft);color:var(--coral-d);border:0;font-weight:900;font-size:12px;padding:9px 12px;border-radius:999px;cursor:pointer;font-family:inherit}
+
+/* hero */
+.hero{padding:44px 0 30px;position:relative;text-align:center}
+.blob{position:absolute;z-index:0;border-radius:50%;filter:blur(2px);opacity:.55}
+.b-a{width:240px;height:240px;background:#ffe1d8;top:20px;inset-inline-start:-60px}
+.b-b{width:180px;height:180px;background:#e7f7f3;bottom:0;inset-inline-end:-40px}
+.hero .wrap{position:relative;z-index:2}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px dashed #ffcfc2;color:var(--coral-d);font-weight:800;font-size:13px;padding:8px 18px;border-radius:999px;margin-bottom:20px}
+.hero h1{font-size:clamp(31px,5vw,54px);margin-bottom:16px}
+.hero h1 u{text-decoration:none;background:linear-gradient(180deg,transparent 64%,var(--yellow) 64%);padding:0 8px 6px}
+.hero p{color:var(--gray);font-size:16.5px;max-width:560px;margin:0 auto 28px}
+.hbtns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+.avatars{display:flex;justify-content:center;align-items:center;gap:14px;font-size:13.5px;color:var(--gray);font-weight:700}
+.stack{display:flex}
+.stack span{width:38px;height:38px;border-radius:50%;border:3px solid var(--cream);margin-inline-start:-12px;display:grid;place-items:center;font-weight:900;font-size:14px;color:#fff}
+.stack span:nth-child(1){background:var(--coral);margin:0}
+.stack span:nth-child(2){background:var(--teal)}
+.stack span:nth-child(3){background:var(--yellow);color:#5c3a00}
+.stack span:nth-child(4){background:#8f7bd8}
+
+/* why cards */
+.why{padding:56px 0}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.wcard{background:#fff;border-radius:26px;padding:28px 24px;border:2px solid #ffe9e2;transition:.2s}
+.wcard:nth-child(2){border-color:#e2f5f1;transform:translateY(-10px)}
+.wcard:nth-child(3){border-color:#fff0cc}
+.wcard:hover{transform:translateY(-4px)}
+.wcard .ic{width:56px;height:56px;border-radius:20px;display:grid;place-items:center;margin-bottom:16px;background:var(--soft);color:var(--coral-d)}
+.wcard:nth-child(2) .ic{background:#e2f5f1;color:#1f8a7c}
+.wcard:nth-child(3) .ic{background:#fff0cc;color:#b07d00}
+.wcard h3{font-size:16.5px;margin-bottom:7px}
+.wcard p{font-size:14px;color:var(--gray)}
+
+/* tiles services */
+.svc{padding:56px 0;background:#fff;border-radius:44px 44px 0 0;border-top:2px solid #ffe9e2}
+.shead{text-align:center;max-width:560px;margin:0 auto 36px}
+.shead h2{font-size:clamp(23px,3.2vw,34px);margin-bottom:8px}
+.shead p{color:var(--gray);font-size:15px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tile{border-radius:24px;padding:26px;border:2px solid #f1ecea;position:relative;overflow:hidden;transition:.2s}
+.tile:hover{transform:rotate(-.6deg) scale(1.01);border-color:var(--coral)}
+.tile:nth-child(1){background:#fff5f2}
+.tile:nth-child(2){background:#eefaf8}
+.tile:nth-child(3){background:#fff9e8}
+.tile:nth-child(4){background:#f5f2ff}
+.tile h3{font-size:17px;margin-bottom:6px}
+.tile p{font-size:14px;color:#7b655b}
+.tile .emo{position:absolute;inset-inline-end:18px;top:16px;opacity:.9;line-height:0}
+.tile .age{display:inline-block;font-size:11.5px;font-weight:900;background:#fff;color:var(--coral-d);padding:3px 11px;border-radius:999px;margin-bottom:10px}
+
+/* age bands */
+.ages{padding:56px 0}
+.bands{display:grid;gap:12px;margin-top:30px}
+.band{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;background:#fff;border-radius:20px;padding:18px 22px;border:2px solid #ffe9e2}
+.band .yrs{font-weight:900;font-size:19px;color:var(--coral);text-align:center;border-inline-end:2px dashed #ffe0d6}
+.band p{font-size:14.5px;color:#7b655b}
+
+/* parents quotes */
+.quotes{background:var(--soft);padding:56px 0;border-radius:44px 44px 0 0}
+.bubbles{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
+.bub{background:#fff;border-radius:26px 26px 26px 8px;padding:24px;position:relative}
+.bub:nth-child(2){border-radius:26px 26px 8px 26px;background:#fffdf5}
+.bub p{font-size:14.5px;margin-bottom:14px}
+.bub .who{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:800}
+.bub .who i{width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-style:normal;font-size:13px}
+
+/* info */
+.info{padding:56px 0}
+.igrid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+.hours{background:#fff;border-radius:26px;padding:28px;border:2px solid #ffe9e2}
+.hours h3{font-size:17px;margin-bottom:16px}
+.hrow{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:2px dotted #ffe9e2;font-size:14.5px}
+.hrow:last-child{border:0}
+.pill{background:#eefaf8;color:#1f8a7c;font-weight:800;font-size:13px;padding:3px 12px;border-radius:999px}
+.closed{background:#ffe9e2;color:var(--coral-d);font-weight:800;font-size:13px;padding:3px 12px;border-radius:999px}
+.mapbox{border-radius:26px;border:2px dashed #ffcfc2;background:#fff;display:grid;place-items:center;text-align:center;padding:28px;color:var(--gray);font-weight:800;font-size:14px}
+.mapbox .pin{width:56px;height:56px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;margin:0 auto 12px}
+
+/* cta */
+.final{padding:20px 0 64px}
+.fcard{background:linear-gradient(135deg,var(--coral),#f08b52);border-radius:34px;color:#fff;padding:44px;text-align:center}
+.fcard h2{font-size:clamp(22px,3vw,32px);margin-bottom:10px}
+.fcard p{opacity:.95;margin-bottom:24px;font-size:15px}
+.fcard .btn{background:#fff;color:var(--coral-d);font-size:15px;padding:14px 30px}
+
+footer{padding:26px 0 34px;font-size:13px;color:var(--gray)}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.wa{position:fixed;inset-block-end:20px;inset-inline-start:20px;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 26px #25d36666;z-index:50}
+@media(max-width:880px){
+ .cards3,.tiles,.bubbles,.igrid{grid-template-columns:1fr}
+ .wcard:nth-child(2){transform:none}
+ .band{grid-template-columns:1fr;gap:8px}
+ .band .yrs{border-inline-end:0;border-bottom:2px dashed #ffe0d6;padding-bottom:6px;text-align:start}
+ .hbar{flex-wrap:wrap}
+}
+
+.telnum{unicode-bidi:isolate;direction:ltr;display:inline-block}
+.madeby{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:inherit}
+.madeby b{display:block;font-size:15px;letter-spacing:.01em;line-height:1.2}
+.madeby i{display:block;font-style:normal;font-size:11px;opacity:.62;font-weight:600;line-height:1.3}
+</style>
+</head>
+<body>
+
+<header><div class="wrap"><div class="hbar">
+  <a class="brand" href="#"><span class="m"><svg width="44" height="44" viewBox="0 0 48 48" fill="none" role="img" aria-label="Les Petits Sourires">
+<path d="M24 4c12.2 0 20 8.2 20 20s-7.8 20-20 20S4 35.8 4 24 11.8 4 24 4Z" fill="#ffc94d" transform="rotate(-6 24 24)"/>
+<circle cx="18.2" cy="21" r="2.7" fill="#3a2018"/>
+<circle cx="30.2" cy="21" r="2.7" fill="#3a2018"/>
+<path d="M15.6 27.8c2.2 4.8 15.2 4.8 17.4 0" stroke="#3a2018" stroke-width="3" stroke-linecap="round"/>
+</svg></span><span><b class="wn">Les Petits Sourires</b>
+    <small class="ar">عيادة أسنان الأطفال — باب الزوار</small><small class="fr" hidden>Dentisterie pédiatrique — Bab Ezzouar</small></span></a>
+  <div class="hact">
+    <button class="lang" onclick="tg()">FR</button>
+    <a class="btn b1" href="https://wa.me/213671523654"><span class="ar">حجز موعد</span><span class="fr" hidden>Prendre RDV</span></a>
+  </div>
+</div></div></header>
+
+<section class="hero">
+  <div class="blob b-a"></div><div class="blob b-b"></div>
+  <div class="wrap">
+    <span class="tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3c-2.2 0-3 1-4.5 1S5 3.4 4.2 4.5C2.9 6.2 3.3 9 4.3 11.4c.7 1.6 1 2.5 1.2 4 .3 2 .6 5.6 2.3 5.6 1.6 0 1.4-3.2 2-4.6.4-1 1-1.6 2.2-1.6s1.8.6 2.2 1.6c.6 1.4.4 4.6 2 4.6 1.7 0 2-3.6 2.3-5.6.2-1.5.5-2.4 1.2-4 1-2.4 1.4-5.2.1-6.9C19 3.4 18 4 16.5 4S14.2 3 12 3Z"/></svg> <span class="ar">من 3 سنين فما فوق</span><span class="fr" hidden>Dès 3 ans</span></span>
+    <h1 class="ar">أسنان صغيرة،<br><u>بلا خوف وبلا دموع</u></h1>
+    <h1 class="fr" hidden>De petites dents,<br><u>sans peur ni larmes</u></h1>
+    <p class="ar">جلسات هادية، الوالدين يقعدو مع الطفل، وكل خطوة نشرحوها قبل ما نديروها.</p>
+    <p class="fr" hidden>Des séances calmes, les parents restent à côté, et chaque étape est expliquée avant.</p>
+    <div class="hbtns">
+      <a class="btn b1" href="https://wa.me/213671523654"><span class="ar">احجز على واتساب</span><span class="fr" hidden>Réserver sur WhatsApp</span></a>
+      <a class="btn b2" href="#svc"><span class="ar">شوف الخدمات</span><span class="fr" hidden>Voir les soins</span></a>
+    </div>
+    <div class="avatars">
+      <div class="stack"><span>ي</span><span>ن</span><span>ر</span><span>+</span></div>
+      <span class="ar">+1500 طفل عدّاو من هنا</span><span class="fr" hidden>+1500 enfants accueillis</span>
+    </div>
+  </div>
+</section>
+
+<section class="why"><div class="wrap">
+  <div class="shead">
+    <h2 class="ar">علاش الصغار يرتاحو هنا؟</h2><h2 class="fr" hidden>Pourquoi les enfants sont à l'aise ?</h2>
+  </div>
+  <div class="cards3">
+    <div class="wcard"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/></svg></div>
+      <h3 class="ar">بلا وجيعة</h3><h3 class="fr" hidden>Sans douleur</h3>
+      <p class="ar">تخدير موضعي لطيف، وجلسات قصيرة باش الطفل ما يتعبش.</p>
+      <p class="fr" hidden>Anesthésie douce et séances courtes.</p></div>
+    <div class="wcard"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 20s-7-4.3-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.7-7 9-7 9Z"/></svg></div>
+      <h3 class="ar">الوالدين معاه</h3><h3 class="fr" hidden>Parents présents</h3>
+      <p class="ar">الوالد ولا الوالدة يقعدو في القاعة مع الطفل — بلا استثناء.</p>
+      <p class="fr" hidden>Un parent reste avec l'enfant, toujours.</p></div>
+    <div class="wcard"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/></svg></div>
+      <h3 class="ar">شرح باللعب</h3><h3 class="fr" hidden>On explique en jouant</h3>
+      <p class="ar">نوريو الطفل الأدوات قبل ما نستعملوها، باش يعرف واش جاي.</p>
+      <p class="fr" hidden>On montre les instruments avant de les utiliser.</p></div>
+  </div>
+</div></section>
+
+<section class="svc" id="svc"><div class="wrap">
+  <div class="shead">
+    <h2 class="ar">واش نديرو للصغار</h2><h2 class="fr" hidden>Ce qu'on fait pour les enfants</h2>
+    <p class="ar">من الوقاية حتى العلاج — كل حاجة في بلاصة ملوّنة ومريحة.</p>
+    <p class="fr" hidden>De la prévention aux soins, dans un espace coloré et rassurant.</p>
+  </div>
+  <div class="tiles">
+    <div class="tile"><span class="emo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#d4533f" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+      <span class="age"><span class="ar">من 3 سنين</span><span class="fr" hidden>dès 3 ans</span></span>
+      <h3 class="ar">فحص ووقاية</h3><h3 class="fr" hidden>Bilan &amp; prévention</h3>
+      <p class="ar">فحص 15 دقيقة يكشف التسوس في بدايتو قبل ما يوجع.</p>
+      <p class="fr" hidden>Un bilan de 15 min qui détecte les caries à temps.</p></div>
+    <div class="tile"><span class="emo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1f8a7c" stroke-width="1.9" stroke-linecap="round"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 2-2 0-1.6-1.4-1.8-1.4-3 0-1 .8-1.7 2-1.7h1.6A3.8 3.8 0 0 0 20 10c0-4-3.6-7-8-7Z"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/></svg></span>
+      <span class="age"><span class="ar">من 5 سنين</span><span class="fr" hidden>dès 5 ans</span></span>
+      <h3 class="ar">حشوات ملوّنة</h3><h3 class="fr" hidden>Composites colorés</h3>
+      <p class="ar">الطفل يختار اللون — الحشوة تولّي حاجة يحبّها ماشي يخاف منها.</p>
+      <p class="fr" hidden>L'enfant choisit la couleur : le soin devient un jeu.</p></div>
+    <div class="tile"><span class="emo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b07d00" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+      <span class="age"><span class="ar">من 6 سنين</span><span class="fr" hidden>dès 6 ans</span></span>
+      <h3 class="ar">فلوريد وسيلانت</h3><h3 class="fr" hidden>Fluor &amp; sealants</h3>
+      <p class="ar">حماية الأضراس الجديدة من التسوس، جلسة وحدة في السنة.</p>
+      <p class="fr" hidden>Protection des molaires, une séance par an.</p></div>
+    <div class="tile"><span class="emo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7a5ec9" stroke-width="1.9" stroke-linecap="round"><path d="M4 20 15 9"/><path d="M14 4h6v6h-6z" rx="2"/><path d="M17 4v6"/></svg></span>
+      <span class="age"><span class="ar">لكل الأعمار</span><span class="fr" hidden>tout âge</span></span>
+      <h3 class="ar">تعليم التفريش</h3><h3 class="fr" hidden>Atelier brossage</h3>
+      <p class="ar">جلسة صغيرة للطفل والوالدين: قداش، كيفاش، وأي فرشاة.</p>
+      <p class="fr" hidden>Un atelier pour l'enfant et les parents.</p></div>
+  </div>
+</div></section>
+
+<section class="ages"><div class="wrap">
+  <div class="shead">
+    <h2 class="ar">شحال في العمر؟</h2><h2 class="fr" hidden>Quel âge ?</h2>
+    <p class="ar">كل مرحلة عندها حاجة مختلفة — هذي خريطة سريعة.</p>
+    <p class="fr" hidden>Chaque âge a ses besoins — voici un repère rapide.</p>
+  </div>
+  <div class="bands">
+    <div class="band"><div class="yrs">3–6</div>
+      <p class="ar">أول زيارة: فحص، فلوريد، وتعلّم التفريش — بلا أي علاج ثقيل.</p>
+      <p class="fr" hidden>Première visite : bilan, fluor, apprentissage du brossage.</p></div>
+    <div class="band"><div class="yrs">7–11</div>
+      <p class="ar">مرحلة تبديل الأسنان: متابعة الترتيب، وسيلانت للأضراس الجديدة.</p>
+      <p class="fr" hidden>Dents de lait / définitives : suivi et sealants.</p></div>
+    <div class="band"><div class="yrs">12+</div>
+      <p class="ar">تقويم إذا لازم، وتنظيف احترافي، وتعلّم العناية الشخصية.</p>
+      <p class="fr" hidden>Orthodontie si besoin, détartrage, autonomie.</p></div>
+  </div>
+</div></section>
+
+<section class="quotes"><div class="wrap">
+  <div class="shead">
+    <h2 class="ar">واش قالو الوالدين</h2><h2 class="fr" hidden>Ce disent les parents</h2>
+  </div>
+  <div class="bubbles">
+    <div class="bub"><p class="ar">«بنتي كانت تخلع من طبيب الأسنان. هنا حكاو معاها، وخلّاوها تشوف الأدوات، ودخلات وحدها المرة الثانية.»</p>
+      <p class="fr" hidden>« Ma fille avait peur du dentiste. Ici on lui a parlé et montré les instruments ; la deuxième fois, elle est entrée seule. »</p>
+      <div class="who"><i>ن</i><span class="ar">نوال . ب — باب الزوار</span><span class="fr" hidden>Nawel B. — Bab Ezzouar</span></div></div>
+    <div class="bub"><p class="ar">«الجلسة 20 دقيقة، ما تستنّاش. والثمن معقول مقارنة بالعيادات الأخرى.»</p>
+      <p class="fr" hidden>« Séance de 20 min, pas d'attente, tarif raisonnable. »</p>
+      <div class="who"><i>ك</i><span class="ar">كريم . م — برج الكيفان</span><span class="fr" hidden>Karim M. — Bordj El Kiffan</span></div></div>
+  </div>
+</div></section>
+
+<section class="info"><div class="wrap igrid">
+  <div class="hours">
+    <h3><span class="ar">أوقات العمل</span><span class="fr" hidden>Horaires</span></h3>
+    <div class="hrow"><b class="ar">الأحد — الخميس</b><b class="fr" hidden>Dim — Jeu</b><span class="pill"><span class="telnum" dir="ltr">09:00 – 17:00</span></span></div>
+    <div class="hrow"><b class="ar">السبت</b><b class="fr" hidden>Samedi</b><span class="pill"><span class="telnum" dir="ltr">09:00 – 13:00</span></span></div>
+    <div class="hrow"><b class="ar">الجمعة</b><b class="fr" hidden>Vendredi</b><span class="closed"><span class="ar">مغلق</span><span class="fr" hidden>Fermé</span></span></div>
+    <div class="hrow"><b class="ar">الهاتف</b><b class="fr" hidden>Téléphone</b><b><span class="telnum" dir="ltr">0671 52 36 54</span></b></div>
+    <div class="hrow"><b class="ar">العنوان</b><b class="fr" hidden>Adresse</b><b class="ar">حي 5 جويلية، باب الزوار</b><b class="fr" hidden>Cité 5 Juillet, Bab Ezzouar</b></div>
+  </div>
+  <div class="mapbox">
+    <div class="pin"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+    <span class="ar">خريطة Google — باب الزوار</span><span class="fr" hidden>Google Maps — Bab Ezzouar</span>
+  </div>
+</div></section>
+
+<section class="final"><div class="wrap"><div class="fcard">
+  <h2 class="ar">الزيارة الأولى أهم زيارة</h2><h2 class="fr" hidden>La première visite compte le plus</h2>
+  <p class="ar">خلّي أول تجربة للطفل تكون هادية — واحجز في دقيقة على واتساب.</p>
+  <p class="fr" hidden>Offrez à votre enfant une première expérience sereine.</p>
+  <a class="btn" href="https://wa.me/213671523654"><span class="ar">احجز على واتساب</span><span class="fr" hidden>Réserver sur WhatsApp</span></a>
+</div></div></section>
+
+<footer><div class="wrap">
+  <span>Les Petits Sourires · Bab Ezzouar</span><span class="madeby"><svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0f766e"/><path d="M20 9c-2.4 0-3.2 1.1-4.9 1.1S13 9.4 12.1 10.6c-1.4 1.9-1 5 .1 7.6.8 1.8 1.1 2.7 1.3 4.4.3 2.2.7 6.1 2.5 6.1 1.7 0 1.5-3.5 2.2-5 .4-1.1 1.1-1.8 2.4-1.8s2 .7 2.4 1.8c.7 1.5.5 5 2.2 5 1.8 0 2.2-3.9 2.5-6.1.2-1.7.5-2.6 1.3-4.4 1.1-2.6 1.5-5.7.1-7.6C27 9.4 25.9 10.1 24.9 10.1S22.4 9 20 9Z" fill="#fff"/><circle cx="31" cy="10" r="4.5" fill="#22d3ee"/></svg><span><b>SiteTabib</b><i>مواقع عيادات الأسنان</i></span></span>
+</div></footer>
+
+<a class="wa" href="https://wa.me/213671523654"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.6.1-1.3 0-2.6-.6-2.2-1-3.6-3.3-3.7-3.4-.2-.2-.9-1.2-.9-2.3s.6-1.6.8-1.9c.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2.1.4 0 .6l-.4.5c-.2.2-.3.3-.1.6.3.5.7 1 1.2 1.4.6.5 1.1.8 1.4.9.3.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.5.2.5.3.5.5s0 .8-.2 1.4Z"/></svg></a>
+
+<script>
+/* داخل المعاينة: الروابط الداخلية تتفتح في نفس الإطار بدل نافذة جديدة */
+if (window.top !== window.self) {
+  document.querySelectorAll('a[target="_blank"]').forEach(function(a){
+    var h = a.getAttribute('href') || '';
+    if (h.indexOf('//') === -1 && h.indexOf('wa.me') === -1) a.removeAttribute('target');
+  });
+}
+
+var fr=false;
+function tg(){
+  fr=!fr;
+  document.querySelectorAll('.ar').forEach(function(e){e.hidden=fr});
+  document.querySelectorAll('.fr').forEach(function(e){e.hidden=!fr});
+  document.documentElement.lang=fr?'fr':'ar';
+  document.documentElement.dir=fr?'ltr':'rtl';
+  document.querySelector('.lang').textContent=fr?'AR':'FR';
+}
+</script>
+<script>
+/* المعاينة داخل إطار محمي: الروابط الخارجية تتبلوكى → ننسخ الرقم ونوضّح */
+function __waToast(msg){
+  var d=document.getElementById('__watoast');
+  if(!d){
+    d=document.createElement('div'); d.id='__watoast';
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:18px;z-index:99999;background:#2f5d50;color:#f4efe6;padding:14px 16px;border-radius:14px;font:600 14px/1.5 Tahoma,sans-serif;direction:rtl;box-shadow:0 12px 30px rgba(0,0,0,.35);display:none';
+    document.body.appendChild(d);
+  }
+  d.textContent=msg; d.style.display='block';
+  clearTimeout(window.__wat);
+  window.__wat=setTimeout(function(){d.style.display='none'},5200);
+}
+if (window.top !== window.self) {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"], a[href^="tel:"], a[href^="mailto:"]');
+    if (!a) return;
+    e.preventDefault();
+    var href = a.getAttribute('href');
+    var w = null;
+    try { w = window.open(href, '_blank'); } catch (err) {}
+    if (w && !w.closed) return;
+    if (href.indexOf('wa.me') > -1) {
+      try { navigator.clipboard.writeText('0671523654'); } catch (err) {}
+      __waToast('المعاينة ما تخلّيش واتساب يتحل. الرقم: 0671 52 36 54 — تنسخ، افتح واتساب والصقو.');
+    } else {
+      __waToast('الرابط: ' + href);
+    }
+  }, true);
+}
+</script>
+<script>
+/* زر رجوع يبان غير داخل المعاينة */
+if (window.top !== window.self) {
+  var __b=document.createElement('a');
+  __b.href='#'; __b.textContent='← رجوع';
+  __b.style.cssText='position:fixed;top:10px;inset-inline-start:10px;z-index:999999;background:#2f5d50;color:#f7f2e9;padding:9px 15px;border-radius:99px;font:800 13px Cairo,Tahoma,sans-serif;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.28)';
+  __b.onclick=function(e){e.preventDefault();history.back();};
+  document.body.appendChild(__b);
+}
+</script>
+<script>
+/* فتح النموذج بالفرنسية مباشرة: ?lang=fr */
+if (/[?&]lang=fr/.test(location.search)) { try { tg(); } catch(e) {} }
+</script>
+</body></html>
