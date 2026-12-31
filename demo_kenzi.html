@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0ibm9uZSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFbGl0ZSBEZW50Ij4KPHJlY3QgeD0iMS42IiB5PSIxLjYiIHdpZHRoPSI0NC44IiBoZWlnaHQ9IjQ0LjgiIHJ4PSI1IiBzdHJva2U9IiNjOGE0NWMiIHN0cm9rZS13aWR0aD0iMS4xIiBvcGFjaXR5PSIuNDUiLz4KPHBhdGggZD0iTTI0IDYuNSA0MS41IDI0IDI0IDQxLjUgNi41IDI0IDI0IDYuNVoiIHN0cm9rZT0iI2M4YTQ1YyIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjcwMCIgbGV0dGVyLXNwYWNpbmc9IjEiIGZpbGw9IiNlNmNmOWEiPkVEPC90ZXh0Pgo8L3N2Zz4=">
+<title>Cabinet Dr Kenzi — عيادة أسنان | الدار البيضاء</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0a1a24; --bg2:#0e2632; --gold:#c8a45c; --gold2:#e6cf9a;
+  --ink:#f2f6f7; --mut:#93a9b2; --line:#ffffff1a;
+}
+body{font-family:"Segoe UI",system-ui,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 26px}
+h1,h2,h3{line-height:1.22;font-weight:800;letter-spacing:-.4px}
+a{text-decoration:none;color:inherit}
+[hidden]{display:none!important}
+.gold{color:var(--gold)}
+
+/* header */
+header{position:fixed;inset-inline:0;top:0;z-index:60;background:#0a1a24d9;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:22px;height:74px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.02em;font-size:17px}
+.brand .m{width:44px;height:44px;display:block;flex:none}
+.brand .m svg{transform:rotate(-45deg)}
+.brand .wn{display:block;font-size:14.5px;font-weight:700;letter-spacing:.2em;color:#c8a45c;line-height:1.35}
+.brand small{display:block;font-size:10px;letter-spacing:.22em;color:var(--mut);font-weight:600}
+.bright{margin-inline-start:auto;display:flex;align-items:center;gap:16px}
+.phone{font-size:13.5px;color:var(--mut);letter-spacing:.04em}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 26px;font-weight:800;font-size:13.5px;letter-spacing:.04em;border:1px solid var(--gold);color:var(--gold);cursor:pointer;font-family:inherit;transition:.2s;background:transparent}
+.btn:hover{background:var(--gold);color:#0a1a24}
+.btnfill{background:var(--gold);color:#0a1a24}
+.btnfill:hover{background:var(--gold2)}
+.lang{background:none;border:1px solid var(--line);color:var(--mut);font-weight:800;font-size:11.5px;padding:8px 12px;cursor:pointer;font-family:inherit;letter-spacing:.1em}
+
+/* hero */
+.hero{padding:150px 0 90px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;
+  background:radial-gradient(680px 480px at 78% 35%,#c8a45c22,transparent 72%);pointer-events:none}
+.hrow{display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:end;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;letter-spacing:.26em;font-weight:700;color:var(--gold);text-transform:uppercase;margin-bottom:24px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(34px,5.4vw,66px);font-weight:800}
+.hero h1 span{color:var(--gold);display:block}
+.hero p{color:var(--mut);font-size:16.5px;max-width:520px;margin:24px 0 34px}
+.hbtns{display:flex;gap:12px;flex-wrap:wrap}
+.statbox{border-inline-start:1px solid var(--gold);padding-inline-start:28px;display:grid;gap:26px}
+.stat b{display:block;font-size:40px;font-weight:800;color:var(--gold2);line-height:1}
+.stat span{font-size:12px;letter-spacing:.14em;color:var(--mut);text-transform:uppercase}
+
+/* numbered sections */
+section.blk{padding:90px 0;border-top:1px solid var(--line)}
+.blk-head{display:flex;gap:22px;align-items:baseline;margin-bottom:46px}
+.blk-head .no{font-size:12px;letter-spacing:.24em;color:var(--gold);font-weight:800}
+.blk-head h2{font-size:clamp(24px,3.2vw,38px);font-weight:800}
+.blk-head p{color:var(--mut);font-size:14.5px;margin-top:8px;max-width:560px}
+
+/* services grid minimal */
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line)}
+.sitem{background:var(--bg);padding:32px 24px;transition:.25s}
+.sitem:hover{background:var(--bg2)}
+.sitem .ic{color:var(--gold);margin-bottom:18px}
+.sitem h3{font-size:16px;margin-bottom:8px}
+.sitem p{font-size:13.5px;color:var(--mut)}
+
+/* comparison table */
+.cmp{width:100%;border-collapse:collapse;font-size:14.5px}
+.cmp th,.cmp td{padding:16px 14px;text-align:start;border-bottom:1px solid var(--line)}
+.cmp thead th{font-size:12px;letter-spacing:.12em;color:var(--mut);font-weight:700;text-transform:uppercase}
+.cmp thead th.best{color:var(--gold);border-bottom:1px solid var(--gold)}
+.cmp td.best{background:#c8a45c0f;color:var(--gold2);font-weight:700}
+.cmp tr:hover td{background:#ffffff08}
+.cmp .yes{color:#6fd6a0}
+.cmp .no{color:#8a9aa2}
+
+/* testimonials */
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.quote{border:1px solid var(--line);padding:28px;position:relative}
+.quote::before{content:"”";position:absolute;top:6px;inset-inline-end:20px;font-size:64px;color:var(--gold);opacity:.28;font-family:Georgia,serif;line-height:1}
+.quote p{font-size:14.5px;color:#d5e2e6;margin-bottom:20px}
+.who{display:flex;align-items:center;gap:11px;font-size:13px}
+.who .av{width:38px;height:38px;border-radius:50%;background:linear-gradient(150deg,#c8a45c,#7d5f2c);display:grid;place-items:center;color:#0a1a24;font-weight:900;font-size:15px}
+.who small{display:block;color:var(--mut);font-size:11.5px}
+
+/* booking */
+.book{display:grid;grid-template-columns:1fr .9fr;gap:56px;align-items:center}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:11.5px;letter-spacing:.14em;color:var(--mut);margin-bottom:7px;text-transform:uppercase}
+.field input,.field select{width:100%;background:#ffffff0a;border:1px solid var(--line);color:var(--ink);padding:13px 15px;font-family:inherit;font-size:14.5px;outline:none;transition:.2s}
+.field input:focus,.field select:focus{border-color:var(--gold)}
+.field select option{background:var(--bg2)}
+.note{font-size:12px;color:var(--mut);margin-top:12px}
+.panel{border:1px solid var(--line);padding:34px;background:var(--bg2)}
+.panel h3{font-size:19px;margin-bottom:20px;color:var(--gold2)}
+.pline{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.pline:last-of-type{border:0}
+.pline b{color:var(--mut);font-weight:600}
+.mapmini{margin-top:22px;height:140px;border:1px solid var(--line);display:grid;place-items:center;color:var(--mut);font-size:13px;
+  background:repeating-linear-gradient(0deg,#ffffff06 0 1px,transparent 1px 34px),repeating-linear-gradient(90deg,#ffffff06 0 1px,transparent 1px 34px)}
+
+footer{border-top:1px solid var(--line);padding:30px 0;font-size:12.5px;color:var(--mut)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;inset-block-end:22px;inset-inline-start:22px;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px #25d36655;z-index:60}
+@media(max-width:900px){
+ .hrow,.book{grid-template-columns:1fr;gap:36px}
+ .sgrid{grid-template-columns:1fr 1fr}
+ .tgrid{grid-template-columns:1fr}
+ .cmp{font-size:13px}
+ .hero{padding:120px 0 60px}
+ .statbox{border-inline-start:0;border-top:1px solid var(--gold);padding:24px 0 0;grid-template-columns:1fr 1fr}
+}
+
+.telnum{unicode-bidi:isolate;direction:ltr;display:inline-block}
+.madeby{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:inherit}
+.madeby b{display:block;font-size:15px;letter-spacing:.01em;line-height:1.2}
+.madeby i{display:block;font-style:normal;font-size:11px;opacity:.62;font-weight:600;line-height:1.3}
+</style>
+</head>
+<body>
+
+<header><div class="wrap bar">
+  <a class="brand" href="#"><span class="m"><svg width="44" height="44" viewBox="0 0 48 48" fill="none" role="img" aria-label="Cabinet Dr Kenzi">
+<rect x="1.6" y="1.6" width="44.8" height="44.8" rx="5" stroke="#c8a45c" stroke-width="1.1" opacity=".45"/>
+<path d="M24 6.5 41.5 24 24 41.5 6.5 24 24 6.5Z" stroke="#c8a45c" stroke-width="1.5"/>
+<text x="24" y="30" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="700" letter-spacing="1" fill="#e6cf9a">ED</text>
+</svg></span><span><b class="wn">DR KENZI</b>
+    <small class="ar">عيادة أسنان — الجزائر</small><small class="fr" hidden>Soins dentaires — Alger</small></span></a>
+  <div class="bright">
+    <button class="lang" onclick="tg()">FR</button>
+    <span class="phone"><span class="telnum" dir="ltr">0671 52 36 54</span></span>
+    <a class="btn btnfill" href="https://wa.me/213671523654"><span class="ar">استشارة</span><span class="fr" hidden>Consultation</span></a>
+  </div>
+</div></header>
+
+<section class="hero"><div class="wrap hrow">
+  <div>
+    <span class="eyebrow"><span class="ar">طب أسنان عام · الدار البيضاء</span><span class="fr" hidden>Soins dentaires · Dar El Beida</span></span>
+    <h1 class="ar">عيادة أسنان كاملة<span>من الحشو للزرع</span></h1>
+    <h1 class="fr" hidden>Un implant qui vous rend<span>le sourire et le plaisir</span></h1>
+    <p class="ar">فحص، حشو، علاج العصب، تنظيف، تيجان وزرع — كلشي في بلاصة وحدة، بخطة وثمن واضحين من أول جلسة.</p>
+    <p class="fr" hidden>Imagerie numérique, analyse complète et implants sur mesure — suivi 12 mois inclus.</p>
+    <div class="hbtns">
+      <a class="btn btnfill" href="#book"><span class="ar">احجز استشارة</span><span class="fr" hidden>Prendre RDV</span></a>
+      <a class="btn" href="#cmp"><span class="ar">زرع ولا جسر؟</span><span class="fr" hidden>Implant ou bridge ?</span></a>
+    </div>
+  </div>
+  <div class="statbox">
+    <div class="stat"><b>4.9</b><span class="ar">تقييم المرضى</span><span class="fr" hidden>Avis patients</span></div>
+    <div class="stat"><b>14</b><span class="ar">تقييم Google</span><span class="fr" hidden>avis Google</span></div>
+    <div class="stat"><b>24h</b><span class="ar">تأكيد الموعد</span><span class="fr" hidden>Confirmation</span></div>
+  </div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <div class="blk-head"><div class="no">01</div>
+    <div><h2 class="ar">العلاجات</h2><h2 class="fr" hidden>Nos soins</h2>
+      <p class="ar">كل حاجة تحت سقف واحد، ببروتوكول واضح لكل حالة.</p>
+      <p class="fr" hidden>Tous les soins sous un même toit, avec un protocole clair.</p></div>
+  </div>
+  <div class="sgrid">
+    <div class="sitem"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-2.2 0-3 1-4.5 1S5 3.4 4.2 4.5C2.9 6.2 3.3 9 4.3 11.4c.7 1.6 1 2.5 1.2 4 .3 2 .6 5.6 2.3 5.6 1.6 0 1.4-3.2 2-4.6.4-1 1-1.6 2.2-1.6s1.8.6 2.2 1.6c.6 1.4.4 4.6 2 4.6 1.7 0 2-3.6 2.3-5.6.2-1.5.5-2.4 1.2-4 1-2.4 1.4-5.2.1-6.9C19 3.4 18 4 16.5 4S14.2 3 12 3Z"/></svg></div>
+      <h3 class="ar">زرع أسنان</h3><h3 class="fr" hidden>Implants</h3>
+      <p class="ar">زرعة بقياسات دقيقة، ومتابعة بعد العملية.</p><p class="fr" hidden>Quand la situation le permet.</p></div>
+    <div class="sitem"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/></svg></div>
+      <h3 class="ar">تيجان زيركون</h3><h3 class="fr" hidden>Couronnes zircone</h3>
+      <p class="ar">لون وطبيعة قريبين من السن الحقيقي.</p><p class="fr" hidden>Esthétique et naturel.</p></div>
+    <div class="sitem"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <h3 class="ar">حشو وعلاج العصب</h3><h3 class="fr" hidden>Caries &amp; dévitalisation</h3>
+      <p class="ar">وجيعة تمنعك من النوم؟ نحلوها في جلسة وحدة كي يكون ممكن.</p><p class="fr" hidden>Traitée en une séance quand c'est possible.</p></div>
+    <div class="sitem"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20s-7-4.3-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.7-7 9-7 9Z"/></svg></div>
+      <h3 class="ar">تنظيف وتلميع</h3><h3 class="fr" hidden>Détartrage</h3>
+      <p class="ar">جير وتصبغات: 30 دقيقة والفرق يبان في نفس اليوم.</p><p class="fr" hidden>30 minutes, la différence se voit le jour même.</p></div>
+  </div>
+</div></section>
+
+<section class="blk" id="cmp"><div class="wrap">
+  <div class="blk-head"><div class="no">02</div>
+    <div><h2 class="ar">زرعة، جسر، ولا طقم؟</h2><h2 class="fr" hidden>Implant, bridge ou prothèse ?</h2>
+      <p class="ar">قارن بنفسك قبل ما تقرّر. السعر النهائي يتبدّل حسب الحالة.</p>
+      <p class="fr" hidden>Comparez avant de décider. Le tarif dépend du cas.</p></div>
+  </div>
+  <table class="cmp">
+    <thead><tr>
+      <th><span class="ar">المقارنة</span><span class="fr" hidden>Critère</span></th>
+      <th class="best"><span class="ar">زرعة</span><span class="fr" hidden>Implant</span></th>
+      <th><span class="ar">جسر</span><span class="fr" hidden>Bridge</span></th>
+      <th><span class="ar">طقم متحرك</span><span class="fr" hidden>Prothèse amovible</span></th>
+    </tr></thead>
+    <tbody>
+      <tr><td><b class="ar">السن المجاور</b><b class="fr" hidden>Dents voisines</b></td>
+        <td class="best"><span class="ar">ما يتمسّش</span><span class="fr" hidden>Intactes</span></td>
+        <td><span class="ar">يتبرّد ويتقصّ</span><span class="fr" hidden>Taillées</span></td>
+        <td class="yes"><span class="ar">ما يتمسّش</span><span class="fr" hidden>Intactes</span></td></tr>
+      <tr><td><b class="ar">العمر</b><b class="fr" hidden>Durée</b></td>
+        <td class="best"><span class="ar">15–25 سنة</span><span class="fr" hidden>15–25 ans</span></td>
+        <td><span class="ar">8–12 سنة</span><span class="fr" hidden>8–12 ans</span></td>
+        <td><span class="ar">5–8 سنين</span><span class="fr" hidden>5–8 ans</span></td></tr>
+      <tr><td><b class="ar">الإحساس</b><b class="fr" hidden>Sensation</b></td>
+        <td class="best"><span class="ar">كي السن الطبيعي</span><span class="fr" hidden>Comme une dent naturelle</span></td>
+        <td><span class="ar">مقبول</span><span class="fr" hidden>Correct</span></td>
+        <td class="no"><span class="ar">جسم غريب</span><span class="fr" hidden>Corps étranger</span></td></tr>
+      <tr><td><b class="ar">المدة</b><b class="fr" hidden>Intervention</b></td>
+        <td class="best"><span class="ar">جلسة + 3 أشهر تثبيت</span><span class="fr" hidden>1 séance + 3 mois</span></td>
+        <td><span class="ar">2 جلسات</span><span class="fr" hidden>2 séances</span></td>
+        <td><span class="ar">4–5 جلسات</span><span class="fr" hidden>4–5 séances</span></td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <div class="blk-head"><div class="no">03</div>
+    <div><h2 class="ar">قالو عليا</h2><h2 class="fr" hidden>Ils en parlent</h2></div>
+  </div>
+  <div class="tgrid">
+    <div class="quote"><p class="ar">«كنت خايف من الزرع. الدكتورة شرحتلي كل خطوة بالتصويرة، وعمليتي عدّات بلا وجيعة.»</p>
+      <p class="fr" hidden>« J'avais peur de l'implant. Tout m'a été expliqué avec les images, l'intervention s'est faite sans douleur. »</p>
+      <div class="who"><span class="av">م</span><div><b class="ar">مراد . ب</b><b class="fr" hidden>Mourad B.</b><small class="ar">زرعة — 2024</small><small class="fr" hidden>Implant — 2024</small></div></div></div>
+    <div class="quote"><p class="ar">«سبق لي درت جسر في عيادة أخرى، وندمت. هنا خدمة نظيفة والمتابعة جدية.»</p>
+      <p class="fr" hidden>« J'avais déjà fait un bridge ailleurs, avec des regrets. Ici, travail propre et suivi sérieux. »</p>
+      <div class="who"><span class="av">س</span><div><b class="ar">سمية . ح</b><b class="fr" hidden>Soumia H.</b><small class="ar">تيجان — 2025</small><small class="fr" hidden>Couronnes — 2025</small></div></div></div>
+    <div class="quote"><p class="ar">«المواعيد محترمة، ما تستنّاش ساعتين في القاعة.»</p>
+      <p class="fr" hidden>« Les rendez-vous sont respectés, pas deux heures d'attente. »</p>
+      <div class="who"><span class="av">ي</span><div><b class="ar">ياسين . ك</b><b class="fr" hidden>Yacine K.</b><small class="ar">علاج لثة — 2025</small><small class="fr" hidden>Gencives — 2025</small></div></div></div>
+  </div>
+</div></section>
+
+<section class="blk" id="book"><div class="wrap book">
+  <div>
+    <div class="blk-head" style="margin-bottom:26px"><div class="no">04</div>
+      <div><h2 class="ar">احجز استشارة</h2><h2 class="fr" hidden>Prendre rendez-vous</h2>
+        <p class="ar">المكالمة الأولى 30 دقيقة، ويطلع معاك تصوير وتحليل.</p>
+        <p class="fr" hidden>Premier rendez-vous : 30 min avec imagerie et analyse.</p></div>
+    </div>
+    <div class="field"><label><span class="ar">الاسم</span><span class="fr" hidden>Nom</span></label><input placeholder="الاسم الكامل"></div>
+    <div class="field"><label><span class="ar">الهاتف</span><span class="fr" hidden>Téléphone</span></label><input placeholder="05 / 06 / 07 ..."></div>
+    <div class="field"><label><span class="ar">نوع العلاج</span><span class="fr" hidden>Type de soin</span></label>
+      <select><option>زرع</option><option>تيجان</option><option>حشو وعصب</option><option>تنظيف</option></select></div>
+    <a class="btn btnfill" style="width:100%;justify-content:center;margin-top:6px" href="https://wa.me/213671523654">
+      <span class="ar">أرسل على واتساب</span><span class="fr" hidden>Envoyer sur WhatsApp</span></a>
+    <p class="note ar">المعلومات تبقى سرية، ونتصلو بك في نفس اليوم.</p>
+    <p class="note fr" hidden>Vos informations restent confidentielles.</p>
+  </div>
+  <div class="panel">
+    <h3 class="ar">العيادة</h3><h3 class="fr" hidden>Le cabinet</h3>
+    <div class="pline"><b class="ar">العنوان</b><b class="fr" hidden>Adresse</b><span class="ar">الدار البيضاء، الجزائر العاصمة</span><span class="fr" hidden>Rue des Frères, Bir Mourad Raïs</span></div>
+    <div class="pline"><b class="ar">الهاتف</b><b class="fr" hidden>Téléphone</b><span><span class="telnum" dir="ltr">0671 52 36 54</span></span></div>
+    <div class="pline"><b class="ar">الأحد — الخميس</b><b class="fr" hidden>Dim — Jeu</b><span><span class="telnum" dir="ltr">09:00 — 18:00</span></span></div>
+    <div class="pline"><b class="ar">السبت</b><b class="fr" hidden>Samedi</b><span><span class="telnum" dir="ltr">09:00 — 14:00</span></span></div>
+    <div class="mapmini"><span class="ar">خريطة Google</span><span class="fr" hidden>Google Maps</span></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Cabinet Dr Kenzi · Bir Mourad Raïs, Alger</span><span class="madeby"><svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0f766e"/><path d="M20 9c-2.4 0-3.2 1.1-4.9 1.1S13 9.4 12.1 10.6c-1.4 1.9-1 5 .1 7.6.8 1.8 1.1 2.7 1.3 4.4.3 2.2.7 6.1 2.5 6.1 1.7 0 1.5-3.5 2.2-5 .4-1.1 1.1-1.8 2.4-1.8s2 .7 2.4 1.8c.7 1.5.5 5 2.2 5 1.8 0 2.2-3.9 2.5-6.1.2-1.7.5-2.6 1.3-4.4 1.1-2.6 1.5-5.7.1-7.6C27 9.4 25.9 10.1 24.9 10.1S22.4 9 20 9Z" fill="#fff"/><circle cx="31" cy="10" r="4.5" fill="#22d3ee"/></svg><span><b>SiteTabib</b><i>مواقع عيادات الأسنان</i></span></span>
+</div></footer>
+
+<a class="wa" href="https://wa.me/213671523654"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.6.1-1.3 0-2.6-.6-2.2-1-3.6-3.3-3.7-3.4-.2-.2-.9-1.2-.9-2.3s.6-1.6.8-1.9c.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2.1.4 0 .6l-.4.5c-.2.2-.3.3-.1.6.3.5.7 1 1.2 1.4.6.5 1.1.8 1.4.9.3.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.5.2.5.3.5.5s0 .8-.2 1.4Z"/></svg></a>
+
+<script>
+/* داخل المعاينة: الروابط الداخلية تتفتح في نفس الإطار بدل نافذة جديدة */
+if (window.top !== window.self) {
+  document.querySelectorAll('a[target="_blank"]').forEach(function(a){
+    var h = a.getAttribute('href') || '';
+    if (h.indexOf('//') === -1 && h.indexOf('wa.me') === -1) a.removeAttribute('target');
+  });
+}
+
+var fr=false;
+function tg(){
+  fr=!fr;
+  document.querySelectorAll('.ar').forEach(function(e){e.hidden=fr});
+  document.querySelectorAll('.fr').forEach(function(e){e.hidden=!fr});
+  document.documentElement.lang=fr?'fr':'ar';
+  document.documentElement.dir=fr?'ltr':'rtl';
+  document.querySelector('.lang').textContent=fr?'AR':'FR';
+}
+document.querySelectorAll('a[href="#book"],a[href="#cmp"]').forEach(function(a){
+  a.addEventListener('click',function(e){
+    var t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();window.scrollTo({top:t.offsetTop-80,behavior:'smooth'});}
+  });
+});
+</script>
+<script>
+/* المعاينة داخل إطار محمي: الروابط الخارجية تتبلوكى → ننسخ الرقم ونوضّح */
+function __waToast(msg){
+  var d=document.getElementById('__watoast');
+  if(!d){
+    d=document.createElement('div'); d.id='__watoast';
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:18px;z-index:99999;background:#2f5d50;color:#f4efe6;padding:14px 16px;border-radius:14px;font:600 14px/1.5 Tahoma,sans-serif;direction:rtl;box-shadow:0 12px 30px rgba(0,0,0,.35);display:none';
+    document.body.appendChild(d);
+  }
+  d.textContent=msg; d.style.display='block';
+  clearTimeout(window.__wat);
+  window.__wat=setTimeout(function(){d.style.display='none'},5200);
+}
+if (window.top !== window.self) {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"], a[href^="tel:"], a[href^="mailto:"]');
+    if (!a) return;
+    e.preventDefault();
+    var href = a.getAttribute('href');
+    var w = null;
+    try { w = window.open(href, '_blank'); } catch (err) {}
+    if (w && !w.closed) return;
+    if (href.indexOf('wa.me') > -1) {
+      try { navigator.clipboard.writeText('0671523654'); } catch (err) {}
+      __waToast('المعاينة ما تخلّيش واتساب يتحل. الرقم: 0671 52 36 54 — تنسخ، افتح واتساب والصقو.');
+    } else {
+      __waToast('الرابط: ' + href);
+    }
+  }, true);
+}
+</script>
+<script>
+/* زر رجوع يبان غير داخل المعاينة */
+if (window.top !== window.self) {
+  var __b=document.createElement('a');
+  __b.href='#'; __b.textContent='← رجوع';
+  __b.style.cssText='position:fixed;top:10px;inset-inline-start:10px;z-index:999999;background:#2f5d50;color:#f7f2e9;padding:9px 15px;border-radius:99px;font:800 13px Cairo,Tahoma,sans-serif;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.28)';
+  __b.onclick=function(e){e.preventDefault();history.back();};
+  document.body.appendChild(__b);
+}
+</script>
+<script>
+/* فتح النموذج بالفرنسية مباشرة: ?lang=fr */
+if (/[?&]lang=fr/.test(location.search)) { try { tg(); } catch(e) {} }
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+</body></html>
